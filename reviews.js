@@ -44,6 +44,155 @@ const REVIEWS = [
         }
     },
     {
+        "id": 1794510800000,
+        "slug": "rings-of-power-season-3-episode-8-review",
+        "seoTitle": "The Rings of Power Season 3 Episode 8 Review | WretVision",
+        "seoDescription": "The Lord of the Rings: The Rings of Power Season 3 Episode 8 review. The Doom of Men, Sauron's surrender to Númenor, Gandalf's standoff, and the final verdict on Season 3.",
+        "category": "tv",
+        "title": "The Lord of the Rings: The Rings of Power (Season 3, Episode 8)",
+        "year": 2026,
+        "director": "Charlotte Brändström",
+        "runtime": "70 min",
+        "rating": "TV-14",
+        "genres": [
+            "Action & Adventure",
+            "Sci-Fi & Fantasy",
+            "Drama"
+        ],
+        "score": 5,
+        "featured": true,
+        "pinnedUntil": "2026-12-06",
+        "series": "The Lord of the Rings: The Rings of Power",
+        "season": 3,
+        "episode": 8,
+        "episodeTitle": "The Doom of Men",
+        "excerpt": "Sauron finally has the One Ring and pulls his big Númenor surrender twist, Gandalf remains the sole redeeming quality, and Season 3 wraps up as a gorgeous, baffling shitshow.",
+        "body": [
+            "Sauron finally forged the One Ring, and for the first time all season this thing actually feels like it is moving into the Second Age endgame. That alone bumps the finale to a 5/10. As always, the graphics are top notch. Very movie like, massive scale, and they clearly upscaled the production quality compared to seasons one and two. Turn your brain off and just stare at the framing and lighting, and it looks like a proper theatrical blockbuster.",
+            "Then people open their mouths and the whole illusion cracks. Sauron walks right out to meet Ar-Pharazôn and the massive Númenórean fleet, only to surrender himself without throwing a single punch. If you know The Silmarillion, that is the classic lore beat where he lets himself get hauled back to Númenor as a prisoner so he can rot the kingdom from the inside, while hiding the One Ring so nobody just frisks him and walks off with it. On paper that is a great move. Too bad the dialogue around it still sounds like actors reading stiff cue cards in expensive armor.",
+            "Over in Barad-dûr, Gandalf gets dragged in as a prisoner, and Daniel Weyman is still the one real redeeming quality in this entire series. I know he is not Ian McKellen, nobody is replacing McKellen, yet he genuinely gives off that old wizard vibe. Sauron tries to tempt him with power and even shifts into Nori Brandyfoot to mess with his head, and Gandalf sees straight through it before teaming up with Pallando to knock Khamûl off the tower. Pallando dies getting a quick redemption, Gandalf heads west with Tom Bombadil, and that whole sequence works because Weyman actually feels like he belongs in Middle earth. Meanwhile Theo is up on the balcony next to Sauron leading war chants like an edgelord mascot. I cannot take a single second of that kid seriously.",
+            "So is Season 3 better than seasons one and two? Visually, yes, the upscale in scale and effects is obvious. Story wise it is the exact same mess, no real leap forward, just the same clunky script and baffling character choices. An absolute shitshow from start to finish. I really hope there is only one season left so Amazon can finally wrap this up and put it out of its misery.",
+            "And yet I watched every single episode. I always come back because I love Tolkien's world and Middle earth too much to look away, and at this point I tune in just to see how much further they are going to fuck it up. Somehow they keep finding new ways to surprise me."
+        ],
+        "images": [],
+        "verdict": "5/10: A massive visual upgrade with the One Ring finally in play and Gandalf carrying the show, but Season 3 as a whole remains a badly written shitshow.",
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/achmETPRJZc9QVXsMPgHwYEyNar.jpg"
+        }
+    },
+    {
+        "id": 1794509800000,
+        "slug": "rings-of-power-season-3-episode-7-review",
+        "seoTitle": "The Rings of Power Season 3 Episode 7 Review | WretVision",
+        "seoDescription": "The Lord of the Rings: The Rings of Power Season 3 Episode 7 review. Sauron forges the One Ring in Mount Doom while boy Nazgûl Theo proves why his subplot is a mess.",
+        "category": "tv",
+        "title": "The Lord of the Rings: The Rings of Power (Season 3, Episode 7)",
+        "year": 2026,
+        "director": "Stefan Schwartz",
+        "runtime": "67 min",
+        "rating": "TV-14",
+        "genres": [
+            "Action & Adventure",
+            "Sci-Fi & Fantasy",
+            "Drama"
+        ],
+        "score": 4.5,
+        "featured": true,
+        "pinnedUntil": "2026-12-06",
+        "series": "The Lord of the Rings: The Rings of Power",
+        "season": 3,
+        "episode": 7,
+        "episodeTitle": "Orodruin",
+        "excerpt": "Sauron finally steps into Mount Doom to forge the One Ring with movie-tier CGI, while Theo's painful Nazgûl subplot continues to confuse anyone who actually knows the films.",
+        "body": [
+            "After seven hours of stalling, Sauron finally walks into Orodruin and forges the One Ring. That alone earns episode seven a 4.5/10. The graphics here are top notch, genuinely movie like, with Sauron pouring his malice into the metal inside Mount Doom while the firelight reflects off the rock walls. Visually it looks like a proper big screen epic. The show needed that payoff badly.",
+            "Then we cut to the kid who becomes a Nazgûl, Theo, and the whole episode nosedives. I kept forgetting his name half the time because that is how much of a waste of time this character is. Not Isildur, the other kid. Horrible actor, flat delivery, and he has no clue how to play the part. He does not look anything like the wraiths or characters from the movies, so every scene with him pulls you straight out of Middle earth.",
+            "His whole arc here is wanting to ditch the ring, realizing he cannot get rid of it because it is attached to his soul, and ending up right back under Sauron's thumb anyway. How that is supposed to line up with Peter Jackson's films is beyond me. I have watched Lord of the Rings more than ten times and The Hobbit plenty of times as well, so for a series to confuse me this much with its own timeline is bizarre. In the actual lore the Nine were kings and lords of men who faded into wraiths, not some random teenager sulking in Mordor. Maybe I missed a throwaway line earlier in the season, or maybe the writers are just making this up as they go. I know which one I am betting on.",
+            "Outside of Mount Doom, the rest of the hour has the exact same disease as the earlier episodes. Bad dialogue, forgettable side characters drifting in and out depending on who got screen time that week, and scenes that go nowhere. At least the One Ring is finally on the board."
+        ],
+        "images": [],
+        "verdict": "4.5/10: Movie-tier CGI inside Mount Doom finally delivers the One Ring, dragged down by stiff dialogue and Theo's baffling, badly acted Nazgûl arc.",
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/achmETPRJZc9QVXsMPgHwYEyNar.jpg"
+        }
+    },
+    {
+        "id": 1794508800000,
+        "slug": "rings-of-power-season-3-episode-6-review",
+        "seoTitle": "The Rings of Power Season 3 Episode 6 Review | WretVision",
+        "seoDescription": "The Lord of the Rings: The Rings of Power Season 3 Episode 6 review. Sauron shapeshifts into Galadriel to kiss Celeborn, sparking internet chaos over a bizarre manipulation scene.",
+        "category": "tv",
+        "title": "The Lord of the Rings: The Rings of Power (Season 3, Episode 6)",
+        "year": 2026,
+        "director": "Stefan Schwartz",
+        "runtime": "64 min",
+        "rating": "TV-14",
+        "genres": [
+            "Action & Adventure",
+            "Sci-Fi & Fantasy",
+            "Drama"
+        ],
+        "score": 4,
+        "featured": true,
+        "pinnedUntil": "2026-12-06",
+        "series": "The Lord of the Rings: The Rings of Power",
+        "season": 3,
+        "episode": 6,
+        "episodeTitle": "From Valinor",
+        "excerpt": "Sauron disguises himself as Galadriel and kisses Celeborn to extract ring-forging secrets, setting the internet on fire while Jamie Campbell Bower quietly carries the scene.",
+        "body": [
+            "Episode six is the one that set the entire internet on fire, and you already know why. Sauron has Celeborn locked up and shapeshifts into Galadriel to trick him into spilling how the Three Elven Rings were forged with gold and silver from Valinor. Right in the middle of that illusion, Sauron as Galadriel kisses Celeborn before dropping the disguise.",
+            "The internet lost its mind over it because practically it is Sauron kissing another guy, so everyone immediately turned it into a big gay controversy discourse. From Sauron's perspective, I actually get the idea behind it. He is showing that he can manipulate anything and anyone, using Celeborn's love for Galadriel to break his guard and get the secrets he needs. Don't get me wrong, I did not like the kiss at all. The whole scene felt weird to me, especially because it feels like Sauron somehow would have figured out how to forge the ring anyway without needing a bizarre shapeshifting makeout session in a dungeon.",
+            "What keeps the scene from turning into pure comedy is the acting. Jamie Campbell Bower, who plays Celeborn (yes, Vecna from Stranger Things), is an excellent actor and sells the shock and betrayal way better than this script deserves. As for Charlie Vickers as Sauron, I am kind of on the fence with him. He is supposed to be this elf like figure who eventually turns into something much more grotesque, and right now he still just looks like a regular dude in dark armor, yet he delivered what he had to deliver and worked well with what they gave him.",
+            "Outside of that dungeon scene, the graphics stay movie quality while the rest of the cast feels completely forgettable because the show keeps chopping up everyone's screen time across too many subplots. It gets a 4/10 for taking a wild swing and giving Bower something real to play."
+        ],
+        "images": [],
+        "verdict": "4/10: A bizarre Sauron-as-Galadriel manipulation kiss that broke the internet, saved from total cringe only by Jamie Campbell Bower's acting and great visuals.",
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/achmETPRJZc9QVXsMPgHwYEyNar.jpg"
+        }
+    },
+    {
+        "id": 1794507800000,
+        "slug": "rings-of-power-season-3-episode-5-review",
+        "seoTitle": "The Rings of Power Season 3 Episode 5 Review | WretVision",
+        "seoDescription": "The Lord of the Rings: The Rings of Power Season 3 Episode 5 review. Sauron tortures Marnûkh, Celeborn's sacrifice, Númenor stalling, and Gandalf carrying the show in Rhûn.",
+        "category": "tv",
+        "title": "The Lord of the Rings: The Rings of Power (Season 3, Episode 5)",
+        "year": 2026,
+        "director": "Sanaa Hamri",
+        "runtime": "55 min",
+        "rating": "TV-14",
+        "genres": [
+            "Action & Adventure",
+            "Sci-Fi & Fantasy",
+            "Drama"
+        ],
+        "score": 3.5,
+        "featured": true,
+        "pinnedUntil": "2026-12-06",
+        "series": "The Lord of the Rings: The Rings of Power",
+        "season": 3,
+        "episode": 5,
+        "episodeTitle": "The Lady of Lórien",
+        "excerpt": "Great CGI and a slight step up from the early episodes, with Gandalf once again proving to be the only real redeeming quality amidst stiff dialogue and forgettable subplots.",
+        "body": [
+            "Episode five is slightly better than the 3/10 disasters from earlier in the season, so I am giving it a 3.5/10, even if half of it evaporates from my brain the second the credits roll. As always, the graphics are nice. Amazon's visual effects team is doing all the heavy lifting while the script coasts along on stiff, forgettable dialogue.",
+            "Sauron opens by interrogating the Good Orc Marnûkh and torturing him over his dead kids to find out where Galadriel and Celeborn ran off to, then Celeborn hands himself over in the woods so Galadriel can slip away. Meanwhile Elrond and Gil-galad are in Númenor dealing with Ar-Pharazôn's political games and fleet demands. Most of the supporting cast here is completely forgettable, not because they are bad actors, just because the show spreads everyone so thin across random subplots that nobody leaves a mark.",
+            "The one thing I actually liked is Gandalf over in Rhûn. He tries to reason with Pallando, gets overpowered, and ends up captured by Khamûl's forces. Even when he is losing, Daniel Weyman is a great Gandalf. I know he is not Ian McKellen, nobody expects him to be, yet he genuinely gives off that old wizard vibe and feels like he belongs in Tolkien's world. At this point he is the only redeeming quality in the entire Rings of Power series.",
+            "A slight bump to 3.5/10, mostly because the pacing didn't put me to sleep this time."
+        ],
+        "images": [],
+        "verdict": "3.5/10: A slight step up from the early 3/10 slog thanks to great visuals and Gandalf's presence, even if the dialogue and side plots remain instantly forgettable.",
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/achmETPRJZc9QVXsMPgHwYEyNar.jpg"
+        }
+    },
+    {
         "id": 1794506800000,
         "slug": "rings-of-power-season-3-episode-4-review",
         "seoTitle": "The Rings of Power Season 3 Episode 4 Review | WretVision",
