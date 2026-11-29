@@ -136,34 +136,68 @@
     byId('review-related').hidden = related.length === 0;
   }
 
-  const ROP_S3_EPISODES = [
-    { ep: 1, title: 'Marnûkh', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-1-review' },
-    { ep: 2, title: 'The Gift of Men', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-2-review' },
-    { ep: 3, title: 'The Secret Fire', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-3-review' },
-    { ep: 4, title: 'Gundabad', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-4-review' },
-    { ep: 5, title: 'Episode 5', date: 'Nov 18', slug: 'rings-of-power-season-3-episode-5-review' },
-    { ep: 6, title: 'Episode 6', date: 'Nov 18', slug: 'rings-of-power-season-3-episode-6-review' },
-    { ep: 7, title: 'Episode 7', date: 'Nov 25', slug: 'rings-of-power-season-3-episode-7-review' },
-    { ep: 8, title: 'Season Finale', date: 'Nov 25', slug: 'rings-of-power-season-3-episode-8-review' }
+  const SERIES_TRACKERS = [
+    {
+      matchSeries: 'blade runner 2099',
+      season: 1,
+      badge: '🔥 AIRING NOW',
+      guideTitle: 'Blade Runner 2099 — Season 1 Episode Guide',
+      episodes: [
+        { ep: 1, title: 'Hades', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-1-review' },
+        { ep: 2, title: 'Birther of Worlds', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-2-review' },
+        { ep: 3, title: 'Ho, Ho, Folks', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-3-review' },
+        { ep: 4, title: 'Memory, Hither Come', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-4-review' },
+        { ep: 5, title: 'My Lord', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-5-review' },
+        { ep: 6, title: 'Kill the Killers', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-6-review' },
+        { ep: 7, title: 'One More Kiss, Dear', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-7-review' },
+        { ep: 8, title: 'Share the Fantasy', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-8-review' }
+      ]
+    },
+    {
+      matchSeries: 'rings of power',
+      season: 3,
+      badge: '✓ COMPLETE',
+      guideTitle: 'The Rings of Power — Season 3 Episode Guide',
+      episodes: [
+        { ep: 1, title: 'Marnûkh', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-1-review' },
+        { ep: 2, title: 'The Gift of Men', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-2-review' },
+        { ep: 3, title: 'The Secret Fire', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-3-review' },
+        { ep: 4, title: 'Gundabad', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-4-review' },
+        { ep: 5, title: 'Episode 5', date: 'Nov 18', slug: 'rings-of-power-season-3-episode-5-review' },
+        { ep: 6, title: 'Episode 6', date: 'Nov 18', slug: 'rings-of-power-season-3-episode-6-review' },
+        { ep: 7, title: 'Episode 7', date: 'Nov 25', slug: 'rings-of-power-season-3-episode-7-review' },
+        { ep: 8, title: 'Season Finale', date: 'Nov 25', slug: 'rings-of-power-season-3-episode-8-review' }
+      ]
+    }
   ];
 
   function renderSeriesNav(review, allReviews) {
     const navEl = byId('series-nav');
     if (!navEl) return;
-    const isRop = (review.series && review.series.toLowerCase().includes('rings of power')) ||
-                  (review.title && review.title.toLowerCase().includes('rings of power'));
-    if (!isRop || review.season !== 3) {
+    const tracker = SERIES_TRACKERS.find(t => {
+      const matchesSeries = (review.series && review.series.toLowerCase().includes(t.matchSeries)) ||
+                            (review.title && review.title.toLowerCase().includes(t.matchSeries));
+      return matchesSeries && review.season === t.season;
+    });
+    if (!tracker) {
       navEl.hidden = true;
       return;
     }
 
+    const badgeEl = navEl.querySelector('.series-nav-badge');
+    const titleEl = navEl.querySelector('.series-nav-title');
+    if (badgeEl) badgeEl.textContent = tracker.badge;
+    if (titleEl) titleEl.textContent = tracker.guideTitle;
+
     const listEl = byId('series-nav-list');
-    listEl.innerHTML = ROP_S3_EPISODES.map(item => {
-      const epReview = allReviews.find(r =>
-        (r.series && r.series.toLowerCase().includes('rings of power') && r.season === 3 && r.episode === item.ep) ||
-        (r.slug && r.slug === item.slug) ||
-        (r.title && r.title.toLowerCase().includes('episode ' + item.ep))
-      );
+    listEl.innerHTML = tracker.episodes.map(item => {
+      const epReview = allReviews.find(r => {
+        if (r.slug && r.slug === item.slug) return true;
+        const matchesSeries = (r.series && r.series.toLowerCase().includes(tracker.matchSeries)) ||
+                              (r.title && r.title.toLowerCase().includes(tracker.matchSeries));
+        if (!matchesSeries || r.season !== tracker.season) return false;
+        return r.episode === item.ep || (r.title && r.title.toLowerCase().includes('episode ' + item.ep));
+      });
 
       const isCurrent = (epReview && (epReview.id === review.id || epReview.slug === review.slug)) ||
                         (review.episode === item.ep);

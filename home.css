@@ -898,6 +898,14 @@ body {
   margin-bottom: 0.95rem;
 }
 
+.series-hub-top-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
 .series-hub-tag {
   display: inline-flex;
   align-items: center;
@@ -910,7 +918,38 @@ body {
   text-transform: uppercase;
   padding: 0.3rem 0.6rem;
   border-radius: 4px;
-  margin-bottom: 0.25rem;
+}
+
+.series-hub-tabs {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.series-hub-tab {
+  appearance: none;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font: 600 0.74rem/1 var(--font-sans);
+  letter-spacing: 0.04em;
+  padding: 0.34rem 0.65rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.series-hub-tab:hover {
+  color: var(--text);
+  border-color: var(--border-lit);
+}
+
+.series-hub-tab.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #111215;
+  font-weight: 700;
 }
 
 .series-hub-title {

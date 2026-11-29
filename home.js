@@ -124,16 +124,48 @@
     }
   }
 
-  const ROP_S3_EPISODES = [
-    { ep: 1, title: 'Marnûkh', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-1-review' },
-    { ep: 2, title: 'The Gift of Men', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-2-review' },
-    { ep: 3, title: 'The Secret Fire', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-3-review' },
-    { ep: 4, title: 'Gundabad', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-4-review' },
-    { ep: 5, title: 'Episode 5', date: 'Nov 18', slug: 'rings-of-power-season-3-episode-5-review' },
-    { ep: 6, title: 'Episode 6', date: 'Nov 18', slug: 'rings-of-power-season-3-episode-6-review' },
-    { ep: 7, title: 'Episode 7', date: 'Nov 25', slug: 'rings-of-power-season-3-episode-7-review' },
-    { ep: 8, title: 'Season Finale', date: 'Nov 25', slug: 'rings-of-power-season-3-episode-8-review' }
+  const SERIES_HUBS = [
+    {
+      id: 'blade-runner-2099',
+      tabLabel: 'Blade Runner 2099 · S1',
+      tag: '🔥 AIRING NOW',
+      title: 'Blade Runner 2099 — Season 1 Tracker',
+      sub: 'Follow every episode reaction from Ep 1 to the Finale',
+      matchSeries: 'blade runner 2099',
+      season: 1,
+      episodes: [
+        { ep: 1, title: 'Hades', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-1-review' },
+        { ep: 2, title: 'Birther of Worlds', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-2-review' },
+        { ep: 3, title: 'Ho, Ho, Folks', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-3-review' },
+        { ep: 4, title: 'Memory, Hither Come', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-4-review' },
+        { ep: 5, title: 'My Lord', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-5-review' },
+        { ep: 6, title: 'Kill the Killers', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-6-review' },
+        { ep: 7, title: 'One More Kiss, Dear', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-7-review' },
+        { ep: 8, title: 'Share the Fantasy', date: 'Nov 25', slug: 'blade-runner-2099-season-1-episode-8-review' }
+      ]
+    },
+    {
+      id: 'rings-of-power',
+      tabLabel: 'Rings of Power · S3',
+      tag: '✓ COMPLETE',
+      title: 'The Rings of Power — Season 3 Tracker',
+      sub: 'All 8 weekly episode reactions from Ep 1 to the Finale',
+      matchSeries: 'rings of power',
+      season: 3,
+      episodes: [
+        { ep: 1, title: 'Marnûkh', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-1-review' },
+        { ep: 2, title: 'The Gift of Men', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-2-review' },
+        { ep: 3, title: 'The Secret Fire', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-3-review' },
+        { ep: 4, title: 'Gundabad', date: 'Nov 11', slug: 'rings-of-power-season-3-episode-4-review' },
+        { ep: 5, title: 'Episode 5', date: 'Nov 18', slug: 'rings-of-power-season-3-episode-5-review' },
+        { ep: 6, title: 'Episode 6', date: 'Nov 18', slug: 'rings-of-power-season-3-episode-6-review' },
+        { ep: 7, title: 'Episode 7', date: 'Nov 25', slug: 'rings-of-power-season-3-episode-7-review' },
+        { ep: 8, title: 'Season Finale', date: 'Nov 25', slug: 'rings-of-power-season-3-episode-8-review' }
+      ]
+    }
   ];
+
+  let activeHubId = SERIES_HUBS[0].id;
 
   function updateHeroForCategory(cat) {
     let target;
@@ -164,27 +196,47 @@
     }
   }
 
-  function setupSeriesHub() {
-    const hubEl = document.getElementById('series-hub-section');
+  function renderSeriesHubContent(hub) {
+    const tagEl = document.getElementById('series-hub-tag');
+    const titleEl = document.getElementById('series-hub-title');
+    const subEl = document.getElementById('series-hub-sub');
+    const tabsEl = document.getElementById('series-hub-tabs');
     const railEl = document.getElementById('series-rail');
-    if (!hubEl || !railEl) return;
+    if (!railEl) return;
 
-    if (pageCat && pageCat !== 'tv') {
-      hubEl.hidden = true;
-      return;
+    if (tagEl) tagEl.textContent = hub.tag;
+    if (titleEl) titleEl.textContent = hub.title;
+    if (subEl) subEl.textContent = hub.sub;
+
+    if (tabsEl) {
+      tabsEl.innerHTML = SERIES_HUBS.map(h => `
+        <button type="button"
+                class="series-hub-tab ${h.id === hub.id ? 'is-active' : ''}"
+                role="tab"
+                aria-selected="${h.id === hub.id ? 'true' : 'false'}"
+                data-hub-id="${h.id}">
+          ${h.tabLabel}
+        </button>
+      `).join('');
+
+      tabsEl.querySelectorAll('.series-hub-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const next = SERIES_HUBS.find(h => h.id === btn.dataset.hubId);
+          if (!next || next.id === activeHubId) return;
+          activeHubId = next.id;
+          renderSeriesHubContent(next);
+        });
+      });
     }
 
-    if (currentCategory && currentCategory !== 'all' && currentCategory !== 'tv') {
-      hubEl.hidden = true;
-      return;
-    }
-
-    railEl.innerHTML = ROP_S3_EPISODES.map(item => {
-      const epReview = allReviews.find(r =>
-        (r.series && r.series.toLowerCase().includes('rings of power') && r.season === 3 && r.episode === item.ep) ||
-        (r.slug && r.slug === item.slug) ||
-        (r.title && r.title.toLowerCase().includes('episode ' + item.ep))
-      );
+    railEl.innerHTML = hub.episodes.map(item => {
+      const epReview = allReviews.find(r => {
+        if (r.slug && r.slug === item.slug) return true;
+        const matchesSeries = (r.series && r.series.toLowerCase().includes(hub.matchSeries)) ||
+                              (r.title && r.title.toLowerCase().includes(hub.matchSeries));
+        if (!matchesSeries || r.season !== hub.season) return false;
+        return r.episode === item.ep || (r.title && r.title.toLowerCase().includes('episode ' + item.ep));
+      });
 
       if (epReview) {
         return `
@@ -210,7 +262,25 @@
         </div>
       `;
     }).join('');
+  }
 
+  function setupSeriesHub() {
+    const hubEl = document.getElementById('series-hub-section');
+    const railEl = document.getElementById('series-rail');
+    if (!hubEl || !railEl) return;
+
+    if (pageCat && pageCat !== 'tv') {
+      hubEl.hidden = true;
+      return;
+    }
+
+    if (currentCategory && currentCategory !== 'all' && currentCategory !== 'tv') {
+      hubEl.hidden = true;
+      return;
+    }
+
+    const activeHub = SERIES_HUBS.find(h => h.id === activeHubId) || SERIES_HUBS[0];
+    renderSeriesHubContent(activeHub);
     hubEl.hidden = false;
   }
 
