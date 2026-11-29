@@ -10,6 +10,37 @@
 
 const REVIEWS = [
     {
+      "id": 1795970911931,
+      "slug": "dark-shadows-review",
+      "seoTitle": "Dark Shadows Review (2012) | WretVision",
+      "seoDescription": "Tim Burton and Johnny Depp's Dark Shadows (2012) is a haunted house with nobody home, style everywhere, soul nowhere.",
+      "category": "movie",
+      "title": "Dark Shadows",
+      "year": 2012,
+      "director": "Tim Burton",
+      "runtime": "113 min",
+      "rating": "PG-13",
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "score": 4.0,
+      "featured": false,
+      "excerpt": "Tim Burton and Johnny Depp's Dark Shadows (2012) is a haunted house with nobody home, style everywhere, soul nowhere.",
+      "body": [
+        "Dark Shadows (2012) arrives with a premise that should've been electric. A vampire from the 1700s wakes up in 1972, completely baffled by modernity, trying to reclaim his family estate from the witch who buried him alive. That's genuinely fun territory. The original Dan Curtis soap opera had camp and gothic romance and actual menace running through it. Burton saw all that and thought, yeah but what if we just did another Depp quirk showcase instead. And so here we are.",
+        "There are moments that flicker. The opening is atmospheric, properly moody, and for maybe twenty minutes you think this could actually work. Depp's Barnabas Collins has a few genuinely funny lines when he's clocking the 70s for the first time. Eva Green is committed and magnetic as Angelique, and she's easily the best thing in the film. She plays the villain with real heat and wounded bitterness, which is more emotional complexity than the script deserves. The production design is lush. Burton still has an eye. You can't take that away from him.",
+        "But the film has no idea what it wants to be. Comedy or gothic horror? Neither, really. It drifts between tones without committing to any of them, and that's fatal. The pacing drags badly in the second act, stuffed with subplots that go nowhere and characters who exist as window dressing. Helena Bonham Carter is wasted. The kids are barely characters. There's a sex scene played for laughs that lands with a thud. And the finale collapses into CGI chaos that feels like a completely different, worse film gatecrashed the ending.",
+        "Streaming on various platforms now, Dark Shadows sits in that frustrating tier of Burton and Depp collaborations where the aesthetic is all there and the substance isn't. Compare it to Beetlejuice, which nailed exactly this kind of comedic gothic energy, or even Sleepy Hollow, which at least committed to atmosphere. This one chickens out at every turn. Eva Green deserved a better film built around her performance. Everyone else got what they signed up for."
+      ],
+      "images": [],
+      "verdict": "A wasted premise propped up by one great performance and Burton on autopilot, Dark Shadows (2012) is the rare film that looks exactly like what it is: a passion project where the passion went missing.",
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/fd9Ck4cxVlmtXsbeGtQW7WFuUFI.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/cJYerfZVf2rNwfGMK3MQ8lTbMnY.jpg"
+      }
+    },
+    {
         "id": 1794590800000,
         "slug": "blade-runner-2099-season-1-episode-1-review",
         "seoTitle": "Blade Runner 2099 Season 1 Episode 1 Review | WretVision",
