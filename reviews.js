@@ -10,6 +10,42 @@
 
 const REVIEWS = [
     {
+      "id": 1796072230951,
+      "slug": "final-destination-5-review",
+      "seoTitle": "Final Destination 5 Review (2011) | WretVision",
+      "seoDescription": "Final Destination 5 had no business being this good, and yet here we are, eleven years later, still talking about the gymnastics scene.",
+      "category": "movie",
+      "title": "Final Destination 5",
+      "year": 2011,
+      "director": "Steven Quale",
+      "runtime": "91 min",
+      "rating": "R",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "score": 8.0,
+      "featured": false,
+      "excerpt": "Final Destination 5 had no business being this good, and yet here we are, eleven years later, still talking about the gymnastics scene.",
+      "body": [
+        "By 2011, the Final Destination franchise was running on fumes and everyone knew it. The fourth film, The Final Destination, was a lazy, CGI-bloated mess that felt like it had been greenlit before anyone bothered writing a script. So when Final Destination 5 got announced, the collective response was pretty much a shrug. Another one. Another group of attractive people. Another opening disaster. Another death montage with Rube Goldberg logic and increasingly desperate attempts to shock an audience that had already seen a man get his skull caved in by a flying engine block. The bar was on the floor. And then director Steven Quale did something nobody expected: he cleared it comfortably. This isn't just the best Final Destination sequel. For a lot of fans, it's genuinely in conversation with the original. That's not faint praise. That's a minor miracle.",
+        "The setup follows Sam Lawton, played by Nicholas D'Agosto, who has a premonition during a suspension bridge collapse and pulls a group of coworkers off the bus before disaster strikes. Standard stuff. The bridge sequence is the film's big opening set piece and it earns every penny of the budget. Where The Final Destination leaned hard on unconvincing CGI spectacle, Quale and his team ground this sequence in physical chaos, in real weight and texture. Metal tears. Bodies fall. The bridge doesn't just collapse cinematically, it collapses in a way that feels structural, like you understand why each section is failing. It's tense in the right way. You're watching it and your stomach is dropping before anyone's even died.",
+        "What the fifth film understands that entries three and four mostly forgot is that the death sequences work best when they're earned through genuine dread rather than just mechanical setup. The gymnastics scene is the obvious highlight and if you've seen it, you know exactly what moment I'm talking about. Candice, played by Ellen Wroe, is put through what might be the most elaborately cruel sequence in the entire franchise. The setup takes its time. Loose bolts, a wayward fan, chalk dust, a wobbling beam. You're cataloguing every potential hazard in the frame the same way the film wants you to, and then it delivers in a way that made audiences audibly react. That's craft. Not shock for shock's sake. Genuine dread built brick by brick.",
+        "Tony Todd is back as William Bludworth, the funeral director who exists somewhere between exposition delivery and supernatural presence, and he's as watchable as ever even in a limited role. The core group of survivors is more functional than memorable, honestly. D'Agosto is likeable but fairly thin. Miles Fisher plays Peter, the friend whose grip on sanity starts slipping as the body count rises, and Fisher is doing something genuinely interesting there. He's the film's most compelling character because he's the one who breaks from the formula. His arc takes the film somewhere darker than the franchise usually allows itself to go, and Fisher plays the unravelling with real conviction. Emma Bell is solid as Sam's girlfriend, though the script doesn't give her much beyond caring and surviving.",
+        "The kill sequences across the whole film are inventively staged and notably more grounded in practical effects work than the CGI-happy direction the franchise had been drifting toward. There's a laser eye surgery sequence that is deeply uncomfortable to sit through, not because it's excessive, but because the specific anxieties it targets are ones almost anyone can relate to. It's the mundane horror of a routine procedure going catastrophically wrong in a very precise, very specific way. The acupuncture death that follows later is similarly effective. These aren't deaths that feel designed by committee. Someone actually thought about what would be maximally unsettling and committed to it. That commitment, that specificity, is what separates the best Final Destination kills from the ones that are just noise.",
+        "Quale keeps the pacing tight, which after the bloated runtime of the fourth film feels like a genuine relief. There's no fat here. The film moves. The death sequences are spaced well enough that you're not numbed by the time the next one arrives, but close enough together that the tension never fully releases. The score by Brian Tyler fits the material without calling attention to itself. The cinematography is clean and functional, occasionally rising to something better than that during the death scenes where the framing is used deliberately to control what you see and when you see it. It's not a visually adventurous film by any stretch, but it's a competent and occasionally inspired one, which puts it ahead of most franchise horror from this period.",
+        "The rule introduced in this film, that survivors can extend their lives by killing someone else and passing their remaining time on, is the smartest piece of mythology the series added since the original. It actually raises the stakes in a way the previous sequels hadn't managed. When Peter figures this out and starts taking it seriously, the film shifts gear into something that feels less like a death-countdown procedural and more like an actual thriller. That's unexpected. Miles Fisher's work in the final act is worth watching closely. The scene in the Chinese restaurant where Peter explains his logic is quietly chilling, and the final confrontation between him and Sam doesn't feel like it belongs in a franchise horror sequel. It feels like it belongs in a better film than this one.",
+        "And then there's the ending. If you haven't seen it and somehow made it this far without it being spoiled, I envy you that experience. The final reveal recontextualises the entire film in a way that the franchise genuinely earned rather than just stumbled into. It's a smart piece of construction that must have been baked into the script from the very beginning, and it lands with real impact. It's the kind of ending that makes you want to immediately restart the film to look for the things you missed. Good horror endings are rare. Horror franchise endings that actually add something to the mythology are rarer still. Final Destination 5 delivers one and it goes a long way toward explaining why this film has the reputation it does.",
+        "If you're coming to this fresh, it's streaming across various platforms and it's worth your time, full stop. If you're working through the franchise in order, the jump in quality from The Final Destination to this one is almost disorienting. As a piece of franchise horror it sits up there with the better sequels in genre history, in the same conversation as Scream 4 or Halloween H20 as examples of a series finding a second wind when everyone had written it off. It's not a perfect film. The characters outside of Fisher are a bit thin. Some of the CGI in the bridge sequence hasn't aged gracefully. But the kills are inventive and specific, the pacing is sharp, the new mythology adds real tension, and that ending is legitimately great. That's enough. More than enough."
+      ],
+      "images": [],
+      "verdict": "Final Destination 5 is the franchise refusing to die on its terms, delivering the best entry since the original and an ending that makes the whole series feel like it was building toward something.",
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/5zH9Qe6zaWW4LgtEA8aiTJVUSt4.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5cG2XcylxUIclQsGPBKTtfoqcBV.jpg"
+      }
+    },
+    {
       "id": 1795970911931,
       "slug": "dark-shadows-review",
       "seoTitle": "Dark Shadows Review (2012) | WretVision",
