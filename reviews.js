@@ -10,6 +10,48 @@
 
 const REVIEWS = [
     {
+        "id": 1794677200000,
+        "slug": "blade-runner-2099-season-1-episode-2-review",
+        "seoTitle": "Blade Runner 2099 Season 1 Episode 2 Review | WretVision",
+        "seoDescription": "Blade Runner 2099 Season 1 Episode 2 review. Namaka Moon flashbacks, missing LAPD visas, Cora and Olwen's forced partnership, and a dragged-out Temu True Detective premise.",
+        "category": "tv",
+        "title": "Blade Runner 2099 (Season 1, Episode 2)",
+        "year": 2026,
+        "director": "Jonathan van Tulleken",
+        "runtime": "62 min",
+        "rating": "TV-MA",
+        "genres": [
+            "Sci-Fi & Fantasy",
+            "Drama",
+            "Crime"
+        ],
+        "score": 4,
+        "featured": true,
+        "pinnedUntil": "2026-12-08",
+        "series": "Blade Runner 2099",
+        "season": 1,
+        "episode": 2,
+        "episodeTitle": "Birther of Worlds",
+        "excerpt": "Flashbacks to 2076 and a forced detective partnership between Cora and Olwen turn Blade Runner 2099 into a dragged-out Temu True Detective with zero tension.",
+        "body": [
+            "Episode two slows the entire show down to a crawl right when it should be building momentum. Even if we leave all the Hunter Schafer casting noise to the side for a second, you are still left staring at the core problem: the whole premise of this miniseries is just finding one dude, Marek, and it is already taking forever.",
+            "Birther of Worlds opens up the backstory between Michelle Yeoh's character Olwen and the missing Replicant Marek through flashbacks to 2076. Before the Replicant uprising, the two of them were doing brutal terraforming work on the Namaka Moon, detonating nuclear devices across the surface to make the place livable. Marek wanted to build a real life and a future with Olwen out there, while Olwen pulled back and refused to commit, which is supposed to explain all the emotional baggage hanging over his disappearance now.",
+            "On paper, giving a dying Replicant cop a personal history with her target is classic noir storytelling. The problem is that when both actors deliver every scene with the emotional range of a brick wall, none of that history lands. Instead of feeling haunted by a lost future, those moon flashbacks just feel like cold exposition dropped in to pad out a sixty two minute runtime.",
+            "Back in 2099 Los Angeles, Cora finally reaches the LAPD storage unit to grab the confiscated marker holding the travel visas she needs to get herself and her brother Elias out of the city. Naturally, because TV shows love dragging things out, the marker has already been emptied and tampered with, and Marek is the prime suspect behind it. So her entire infiltration from episode one hits a wall almost immediately.",
+            "That forces Cora into an absurd high wire act inside the department. Still masquerading as a fellow Blade Runner named Marian Jessup, she crosses paths directly with Olwen. Realizing that Olwen is hunting Marek, and knowing one slip will get both her and Elias executed on the spot, Cora talks her way into partnering up with Olwen on the investigation.",
+            "In theory, a terrified human faking her identity while playing detective next to a lethal, observant Replicant with eight days left to live should be tense as hell. You should be on the edge of your seat waiting for Olwen to catch a human tell, a heartbeat, or a slip of the tongue. Instead, the whole dynamic feels like Temu True Detective without the gore and without the tension. Two stiff cops wandering around moody rooms, asking predictable questions, while Olwen is somehow too wrapped up in her own expiration date and stale Marek memories to notice the obvious.",
+            "A huge part of why that tension evaporates goes right back to the wooden acting from episode one. Hunter Schafer plays Cora completely neutral and flat, so you never actually feel the panic of a fugitive walking into a lion's den, and Michelle Yeoh's clipped line delivery makes Olwen sound like she is reading directions off a teleprompter. Remember Rutger Hauer in the 1982 film, where every look and pause carried real danger and soul? Here, everybody feels so artificial that the cat and mouse setup has zero bite.",
+            "Visually, I will still give it credit in episode two. Jonathan van Tulleken's direction and the cinematography are doing all the heavy lifting, with the rain, the neon, and the massive brutalist scale still looking like a proper big screen movie. Amazon clearly handed the effects team a blank check to make it look like Denis Villeneuve's 2049, and that visual hook still works for an episode or two.",
+            "The tragedy is watching that kind of visual craft wasted on a script that stretches twenty minutes of actual plot across a full hour. Everything feels predictable, dragged out, and oddly weightless, like the show expects pretty lighting to cover up the fact that nothing new is being brought to the table."
+        ],
+        "images": [],
+        "verdict": "4/10: Visually slick 2076 flashbacks and a promising cat-and-mouse setup dragged down into a wooden, tension-free Temu True Detective.",
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
+        }
+    },
+    {
       "id": 1796189515566,
       "slug": "host-review",
       "seoTitle": "Host Review (2020) | WretVision",
