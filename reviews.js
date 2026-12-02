@@ -10,6 +10,36 @@
 
 const REVIEWS = [
     {
+      "id": 1796189515566,
+      "slug": "host-review",
+      "seoTitle": "Host Review (2020) | WretVision",
+      "seoDescription": "Fifty-six minutes. Shot entirely on Zoom during lockdown. And it's one of the most effective horror films of the decade.",
+      "category": "movie",
+      "title": "Host",
+      "year": 2020,
+      "director": "Rob Savage",
+      "runtime": "57 min",
+      "rating": "NR",
+      "genres": [
+        "Horror"
+      ],
+      "score": 8.0,
+      "featured": false,
+      "excerpt": "Fifty-six minutes. Shot entirely on Zoom during lockdown. And it's one of the most effective horror films of the decade.",
+      "body": [
+        "Host came out in 2020, made during the first COVID lockdown for about $35,000, and it has absolutely no right being this good. The premise is exactly what it sounds like: a group of friends hold a seance over Zoom, something goes wrong, and people start dying. That's it. Director Rob Savage took the most mundane technology imaginable, the same screen you were staring at for work calls all week, and turned it into something genuinely unsettling. The constraint isn't a gimmick here. It's the whole engine.",
+        "Savage understands spatial horror in a way that most big-budget directors never figure out. Every Brady Bunch grid of faces becomes a source of dread because you're watching six windows at once, waiting for something to move in the wrong one. The practical effects work is quietly brilliant too. No lazy CGI nonsense. When things appear, they feel grounded and physical in a way that completely sells the found footage logic. The cast, playing versions of themselves, feel genuinely terrified rather than performed-terrified. That naturalness matters enormously here.",
+        "The runtime is 56 minutes and that's exactly right. There's no fat on this thing. It doesn't pause to explain the mythology or give you a flashback or introduce a skeptic character who takes twenty minutes to believe what's happening. It trusts you to keep up. Compared to something like Unfriended, which mined similar screen-capture territory but never quite committed hard enough to the horror, Host feels lean and mean and completely focused. It knows what it is and it doesn't waste a single frame trying to be something bigger.",
+        "The only real knock is that it's essentially a pure delivery mechanism with thin characters. You care enough to be scared for them but not enough to feel their deaths the way great horror makes you feel a death. It's atmosphere and mechanics over emotional gut-punch. But honestly that's a minor complaint for a film this sharp and this controlled. Host is streaming across various platforms right now and it costs you less than an hour. Watch it in the dark with headphones on. That's not a suggestion."
+      ],
+      "images": [],
+      "verdict": "56 minutes of lockdown-era horror that proves constraint and commitment beat budget every single time. 8/10.",
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/h7dZpJDORYs5c56dydbrLFkEXpE.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/buop8brXQ8gGiOPrVTxZZUqE8Oa.jpg"
+      }
+    },
+    {
       "id": 1796072230951,
       "slug": "final-destination-5-review",
       "seoTitle": "Final Destination 5 Review (2011) | WretVision",
