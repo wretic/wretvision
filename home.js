@@ -319,27 +319,72 @@
   }
 
   // ── 3. Review Card Template ──
+  function bundleSeriesReviews(list) {
+    const groups = new Map();
+    const result = [];
+
+    for (const r of list) {
+      if (r.series && r.season != null && r.episode != null) {
+        const key = `${r.series.toLowerCase()}::${r.season}`;
+        if (!groups.has(key)) {
+          const entry = { ...r, _episodes: [r] };
+          groups.set(key, entry);
+          result.push(entry);
+        } else {
+          groups.get(key)._episodes.push(r);
+        }
+      } else {
+        result.push(r);
+      }
+    }
+
+    return result.map(item => {
+      if (!item._episodes) return item;
+      const eps = item._episodes;
+      const ep1 = eps.find(e => e.episode === 1) || eps[eps.length - 1];
+      const scores = eps.map(e => e.score).filter(s => typeof s === 'number');
+      const avgScore = scores.length
+        ? Math.round((scores.reduce((a, b) => a + b, 0) / scores.length) * 10) / 10
+        : ep1.score;
+
+      return {
+        ...ep1,
+        _bundleCount: eps.length,
+        _bundleAvgScore: avgScore
+      };
+    });
+  }
+
   function renderCard(r) {
     const imgUrl = r.media?.backdrop || r.media?.poster || '';
     const horror = isHorror(r);
     const categoryLabels = { movie: 'Movie', tv: 'TV', game: 'Game' };
     const saved = getWatchlist().includes(r.id);
+    const isBundle = Boolean(r._bundleCount);
+    const displayScore = isBundle ? r._bundleAvgScore : (r.score ?? '');
+    const hasSeason = /season\s+\d+/i.test(r.title || '');
+    const displayTitle = isBundle
+      ? `${r.series} · Season ${r.season}`
+      : `${r.title}${!hasSeason && r.season ? ` Season ${r.season}` : ''}`;
+    const footerLabel = isBundle
+      ? `View Season (${r._bundleCount} ${r._bundleCount === 1 ? 'Episode' : 'Episodes'}) →`
+      : 'Read Review →';
 
     return `
       <div class="card cat-${r.category} ${horror ? 'is-horror' : ''}" data-id="${r.id}">
         <div class="card-art">
-          <img src="${imgUrl}" alt="${r.title}" loading="lazy" onerror="this.style.display='none'">
+          <img src="${imgUrl}" alt="${displayTitle}" loading="lazy" onerror="this.style.display='none'">
           <span class="card-cat-tag">${categoryLabels[r.category] || 'Media'}</span>
-          <div class="card-score ${horror ? 'horror' : ''}">${r.score ?? ''}</div>
+          <div class="card-score ${horror ? 'horror' : ''}">${displayScore}</div>
           <button class="card-save ${saved ? 'saved' : ''}" data-id="${r.id}" title="Save to Watchlist">${saved ? '★' : '☆'}</button>
         </div>
         <div class="card-body">
           <div class="card-kicker">${(r.genres || []).slice(0, 3).join(' · ')}</div>
-          <h3 class="card-title">${r.title}${r.season ? ` Season ${r.season}` : ''}</h3>
+          <h3 class="card-title">${displayTitle}</h3>
           <div class="card-meta">${[r.year, r.director, r.runtime].filter(Boolean).join(' · ')}</div>
           <p class="card-excerpt">${r.excerpt || r.verdict || ''}</p>
           <div class="card-footer">
-            <span>Read Review →</span>
+            <span>${footerLabel}</span>
           </div>
         </div>
       </div>
@@ -380,18 +425,20 @@
       return matchCat && matchGenre;
     });
 
-    if (filtered.length === 0) {
+    const bundled = bundleSeriesReviews(filtered);
+
+    if (bundled.length === 0) {
       gridEl.innerHTML = `<div class="search-empty" style="grid-column: 1 / -1;">No reviews found for this selection.</div>`;
       if (paginationEl) paginationEl.innerHTML = '';
     } else {
-      const slice = filtered.slice(0, visibleCount);
+      const slice = bundled.slice(0, visibleCount);
       gridEl.innerHTML = slice.map(renderCard).join('');
 
       if (paginationEl) {
-        if (visibleCount < filtered.length) {
-          const remaining = filtered.length - visibleCount;
+        if (visibleCount < bundled.length) {
+          const remaining = bundled.length - visibleCount;
           paginationEl.innerHTML = `
-            <div class="pagination-count">Showing ${slice.length} of ${filtered.length} reviews</div>
+            <div class="pagination-count">Showing ${slice.length} of ${bundled.length} reviews</div>
             <button id="btn-load-more" class="btn-load-more">Load More Reviews (${Math.min(remaining, PAGE_SIZE)} more) ↓</button>
           `;
           document.getElementById('btn-load-more')?.addEventListener('click', () => {
@@ -400,7 +447,7 @@
           });
         } else {
           paginationEl.innerHTML = `
-            <div class="pagination-end">Showing all ${filtered.length} reviews · You've reached the end of the archive.</div>
+            <div class="pagination-end">Showing all ${bundled.length} reviews · You've reached the end of the archive.</div>
           `;
         }
       }
