@@ -77,8 +77,8 @@ const REVIEWS = [
       "images": [],
       "verdict": "56 minutes of lockdown-era horror that proves constraint and commitment beat budget every single time. 8/10.",
       "media": {
-        "poster": "https://image.tmdb.org/t/p/w500/h7dZpJDORYs5c56dydbrLFkEXpE.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/buop8brXQ8gGiOPrVTxZZUqE8Oa.jpg"
+        "poster": "images/movies/host-poster.jpg",
+        "backdrop": "images/movies/host-backdrop.jpg"
       }
     },
     {
