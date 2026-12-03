@@ -10,6 +10,43 @@
 
 const REVIEWS = [
     {
+      "id": 1796291817583,
+      "slug": "infinity-pool-review",
+      "seoTitle": "Infinity Pool Review (2023) | WretVision",
+      "seoDescription": "Brandon Cronenberg's Infinity Pool is a neon-soaked identity crisis that gets under your skin and stays there, even when it's trying too hard.",
+      "category": "movie",
+      "title": "Infinity Pool",
+      "year": 2023,
+      "director": "Brandon Cronenberg",
+      "runtime": "118 min",
+      "rating": "R",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "score": 7.5,
+      "featured": false,
+      "excerpt": "Brandon Cronenberg's Infinity Pool is a neon-soaked identity crisis that gets under your skin and stays there, even when it's trying too hard.",
+      "body": [
+        "There's a particular kind of dread that Infinity Pool (2023) specialises in, and it's not the monster-in-the-dark variety. It's the dread of watching a man dissolve. James Foster, played by Alexander Skarsgård, is a failed novelist on a package holiday with his wealthy wife, and from the first frame you can already smell the rot on him. He's soft. Comfortable. Vaguely ashamed of himself. Cronenberg locks onto that specific flavour of bourgeois hollowness and spends the next two hours feeding it through a meat grinder. The setup is deceptively simple: a foreign country, a car accident, a surreal legal system that offers the rich a way out of execution. What follows is not a simple film. It earns that statement.",
+        "The clone premise is where this thing gets its teeth. The country of Lathos operates on a rule that if you kill someone, you can pay to have a perfect double of yourself executed in your place. You watch. That's the deal. It's a genuinely disturbing concept and Cronenberg doesn't waste it on cheap shock value, at least not immediately. The first execution scene is quietly horrifying because Skarsgård plays it with this stunned animal confusion, like a man watching his own footage from a dream. The horror here isn't gore. It's ontological. What are you if something identical to you just died in your place? The film keeps asking that question, and the answer it arrives at is bleaker than most studio horror would dare go.",
+        "Mia Goth is the reason this film works as well as it does. Full stop. She's playing Gabi, a louche, predatory tourist who attaches herself to James and slowly dismantles whatever remained of his selfhood. Goth has quietly become one of the most interesting actors working in horror right now and her performance here sits comfortably in the same register as Pearl but with a different kind of menace. Where Pearl was wounded, Gabi is surgical. There's a scene mid-film where she laughs at James in a way that's genuinely unsettling, not because it's loud or theatrical, but because you can feel how much she means it. She's not performing cruelty. She's enjoying it. Skarsgård is good too, playing passivity as a kind of slow-motion collapse, but Goth steals every room she walks into.",
+        "Brandon Cronenberg, son of David, is working in a very specific tradition here and he knows it. Body horror. Identity erosion. The flesh as a site of psychological breakdown. You can feel the DNA. But Infinity Pool isn't just pale imitation. It has its own texture, its own colour palette, its own particular obsession with wealth and complicity. The cinematography by Karim Hussain is legitimately beautiful in places, all saturated reds and deep blacks, and the editing during the drug sequence hallucinations is properly disorienting without becoming indulgent music-video nonsense. This is a director with a point of view. It's not borrowed. It's not pastiche. It's uncomfortable in the right ways.",
+        "The film's middle section is where I'd push back a little. Once the basic dynamic is established, James bad, Gabi worse, clones everywhere, Lathos as a moral vacuum, there's a stretch of about thirty minutes where the film keeps reinforcing the same beat without escalating it. James does a terrible thing. James feels briefly bad. Gabi coaxes him further. Repeat. It's not boring exactly, but it's repetitive in a way that dilutes the mounting dread. Pacing is everything in this kind of psychological horror and Cronenberg occasionally lets the film tread water when it should be sinking. The runtime isn't excessive at 118 minutes, but you feel those middle scenes like you feel a held note that goes on just slightly too long.",
+        "The hallucination sequences are divisive and I think they're mostly justified. Cronenberg uses them to externalise what's happening to James's sense of self, all fractured faces and strobing imagery, and they're shot with real conviction. Some audiences will bounce off them. I didn't. They're not random weirdness for its own sake. Each one corresponds to a specific point in James's psychological unravelling and they escalate appropriately. The first one is disorienting. The last one is genuinely nightmarish. If you've sat through anything in the Gaspar Noé filmography, this is tamer but more purposeful. If you're coming in expecting straightforward sci-fi thriller mechanics you might feel ambushed. That's your problem, not the film's.",
+        "Thematically, Infinity Pool is doing something interesting with wealth and consequence. The clone system exists specifically for rich tourists. Locals can't afford it. What Cronenberg is pointing at is the way money insulates certain people from accountability, how the wealthy can literally watch a version of themselves face the music and walk away unchanged, or more accurately, changed for the worse, addicted to the insulation itself. James doesn't come out of this experience wiser or more empathetic. He comes out of it emptier. That's the thesis. The film doesn't moralize about it. It just shows you the mechanism and lets you sit with how normal it feels. That restraint is what elevates it above a lot of prestige horror that mistakes bluntness for depth.",
+        "Comparisons to Ruben Östlund's Triangle of Sadness or even Michael Haneke's work aren't off the mark. This is horror that's also a class critique, and it's more successful at being both simultaneously than most films that attempt that combination. Where it falls short of those comparisons is in its ending. The final act commits to something genuinely bleak and I respected it, but it also felt slightly undercooked, like Cronenberg knew where he wanted to arrive but wasn't entirely sure what the last few steps should feel like. The ending lands. It doesn't soar. For a film this ambitious, that gap is noticeable. It's the difference between a film that haunts you for a week and one that haunts you for a day.",
+        "Infinity Pool is streaming on various platforms now and it's absolutely worth hunting down if you have any appetite for uncomfortable, ideas-driven horror. It's not a perfect film but it's a genuinely interesting one, and in a genre flooded with retreads and IP cash-ins, interesting counts for a lot. Cronenberg has made something that trusts its audience to sit with ambiguity, rewards patience, and contains one of the best horror performances of 2023 in Goth's Gabi. The pacing wobbles and the ending doesn't quite deliver the gut-punch the setup promises, but the journey there is strange and specific in a way that you don't forget quickly. 7.5 out of 10."
+      ],
+      "images": [],
+      "verdict": "Infinity Pool is a deeply uncomfortable film that almost nails its own ambition, carried over the finish line by Mia Goth doing something genuinely unnerving and a director who clearly has things to say about what money does to people.",
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/cQKyNm0Nz6KWiDBQF9w4aZAmOfC.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1xhcEecvRJXQ2OAVO7l9btlrN6D.jpg"
+      }
+    },
+    {
         "id": 1796212763041,
         "slug": "bugonia-review",
         "seoTitle": "Bugonia Review (2025) | WretVision",
