@@ -10,6 +10,43 @@
 
 const REVIEWS = [
     {
+      "id": 1796402566851,
+      "slug": "barbarian-review",
+      "seoTitle": "Barbarian Review (2022) | WretVision",
+      "seoDescription": "Barbarian (2022) is the kind of horror film that makes you realise how rarely anyone actually tries anymore. Tightly wound, genuinely unsettling, and smarter...",
+      "category": "movie",
+      "title": "Barbarian",
+      "year": 2022,
+      "director": "Zach Cregger",
+      "runtime": "103 min",
+      "rating": "R",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "score": 8,
+      "featured": false,
+      "excerpt": "Barbarian (2022) is the kind of horror film that makes you realise how rarely anyone actually tries anymore. Tightly wound, genuinely unsettling, and smarter than it looks.",
+      "body": [
+        "There's a specific kind of dread that Barbarian opens with, and it doesn't come from anything supernatural. It comes from a woman standing in the rain outside an Airbnb she's already paid for, staring at a man she doesn't know who's also already inside it. That's it. That's the whole engine of the first act. And writer-director Zach Cregger knows exactly how to run it. No music sting, no cheap foreshadowing, just the slow crawl of a situation that feels wrong in a way you can't quite name. The film dropped on streaming in late 2022 and word of mouth did all the work. No franchise backing, no IP recognition. Just a film that trusted its own premise.",
+        "Georgina Campbell plays Tess, the woman at the door, and she's doing something a lot of horror leads never bother with: she's being a person. Not a screamer, not a final girl trope getting warmed up for her arc. She's cautious and smart and reads the room constantly, which is rare in this genre. When she hesitates before going downstairs, you believe the hesitation. When she makes a choice that looks questionable from the outside, you understand her reasoning even if your stomach disagrees. Campbell brings a groundedness to the role that the entire film depends on. Without her, this doesn't work. She's carrying a lot of weight quietly and barely breaking a sweat doing it.",
+        "Bill Skarsgard, cast as the man already in the Airbnb, is doing something genuinely interesting here. He's playing against type in the most deliberate way possible. You know his face. You've seen It. Cregger knows you've seen It. The casting is a trap, and it's a smart one. Every time Skarsgard smiles or offers Tess wine or apologises for being there, your brain is screaming at you that this is a trick. The film lets that suspicion breathe for a full act before it starts complicating it. That's real craft. Using an actor's baggage as part of the horror without it becoming a gimmick is harder than it sounds, and it pays off here.",
+        "The tonal shift. Let's talk about it. Somewhere around the midpoint, Barbarian does something that will split an audience cleanly down the middle. It pivots. Hard. A new character enters, the register changes, and the film starts pushing into territory that's equal parts grotesque and darkly comic. Some people are going to hate that pivot. I didn't. Cregger earns it because he's been planting the thematic bones of it from the first frame. The whole film is about property, ownership, who thinks they're entitled to a space and what gets buried underneath that entitlement. The tonal shift isn't a gear change for laughs. It's a widening of the lens. Once you feel the shape of what he's going for, it clicks.",
+        "Justin Long. That's really all you need to say to some people, and they'll already know exactly what note he's playing. His character, AJ, is introduced midway through and immediately establishes himself as someone whose priorities are spectacular in how wrong they are. Long plays the role with this breezy obliviousness that walks a razor-thin line between funny and nauseating. It's a tonal tightrope and he doesn't fall off it. Some of the film's best moments come from AJ's refusal to process anything outside of how it affects him directly. It's a performance that works specifically because Long never oversells the comedic angle. He just plays the guy honestly and lets the audience do the work.",
+        "Cregger's direction is controlled in a way you don't always see from first-time horror directors with a concept this out there. The underground sequences are genuinely claustrophobic. He shoots them with just enough light to make you feel the depth and the wrong geometry of the space without ever showing you so much that your imagination gets to clock off. The sound design is doing heavy lifting throughout, particularly in those passages. The score by Anna Drubich sits low in the mix and pulls rather than pushes. It's textured and unhurried in a way that suits the film's slow accumulation of unease. Nothing here is screaming at you to be scared. It's just making the air feel thicker.",
+        "Pacing is the film's most underappreciated quality. The first act is meticulous to the point where some viewers might be waiting for it to get going, not realising it already has. That patience pays out later because the film has established the specific geography and logic of its world so carefully that when things go sideways you're never confused, only horrified. The runtime sits at about an hour and forty-two minutes and there's genuinely nothing to cut. Every scene is load-bearing. Compare that to something like Nope, which I admire but which runs about fifteen minutes longer than it needs to. Barbarian knows when it's done.",
+        "The ending is where the film earns its keep or loses it, and Barbarian earns it. I won't go into specifics, but the final sequence brings the thematic through-line home in a way that feels inevitable once you're watching it. It's not tidy. It's not comforting. And it's definitely not the kind of ending a studio note would have approved. It lands. That matters enormously to me because a film can do everything right for ninety minutes and fumble at the final hurdle and I will remember the fumble. This one doesn't fumble. It commits. The last image is the right image. Cregger trusts you to sit with it.",
+        "To put Barbarian alongside something like Hereditary or The Black Phone in terms of modern horror doing real work is not hyperbole. It's a different kind of film from both but it belongs in the same conversation. It's currently available on streaming across various platforms, easy to find, no excuses not to watch it. The CGI is minimal and the practical work is excellent, which puts it ahead of half the genre output of the last five years on that criterion alone. It's not a flawless film. The second act pivot will lose some viewers permanently, and I think that's fine. The ones it keeps, it keeps hard."
+      ],
+      "images": [],
+      "verdict": "Barbarian (2022) is the rare horror film that earns every scare it goes for and then some, built on patience, a sharp sense of place, and genuine conviction in its own twisted logic. 8/10.",
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/idT5mnqPcJgSkvpDX7pJffBzdVH.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/kSeU4uk19t82k6Cao7hc6ktDYhF.jpg"
+      }
+    },
+    {
       "id": 1796291817583,
       "slug": "infinity-pool-review",
       "seoTitle": "Infinity Pool Review (2023) | WretVision",
