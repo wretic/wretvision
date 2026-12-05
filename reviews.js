@@ -10,6 +10,38 @@
 
 const REVIEWS = [
     {
+      "id": 1796489608085,
+      "slug": "get-out-review",
+      "seoTitle": "Get Out Review (2017) | WretVision",
+      "seoDescription": "Jordan Peele made one of the sharpest horror films in years and dressed it up as a dinner party. You won't forget the Sunken Place.",
+      "category": "movie",
+      "title": "Get Out",
+      "year": 2017,
+      "director": "Jordan Peele",
+      "runtime": "104 min",
+      "rating": "R",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Horror"
+      ],
+      "score": 9,
+      "featured": false,
+      "excerpt": "Jordan Peele made one of the sharpest horror films in years and dressed it up as a dinner party. You won't forget the Sunken Place.",
+      "body": [
+        "Get Out arrives in 2017 and immediately announces Jordan Peele as someone who actually has something to say. The setup sounds deceptively simple: Black man meets white girlfriend's family, something feels wrong, things escalate. But Peele uses every frame of that premise to build a specific, suffocating kind of dread. It's not haunted house horror. It's something far more grounded and far more disturbing. The horror here is recognition. That forced smile at the dinner table. The way people touch Chris without asking. The micro-aggressions stacking up until the whole thing feels like a pressure cooker with the lid welded shut.",
+        "Daniel Kaluuya carries this film on his back and makes it look effortless. There's a scene early on where he's sitting alone outside, tears running down his face while his eyes stay perfectly still, locked somewhere far away. That's the Sunken Place before we even know what it is. Allison Williams is doing something genuinely unsettling too, all warmth and softness right up until it curdles. The practical hypnosis sequences are properly creepy. Peele shoots them simply, no cheap tricks, just a cup and a voice and suddenly you're watching a man disappear inside himself. That's atmosphere. That's craft without showing off.",
+        "If there's friction, it's that the final act shifts gears pretty hard. The tension Peele has been slowly tightening for 90 minutes gives way to something more visceral and action-driven, and not everyone's going to make that jump comfortably. It works for me personally, Rod's comedic relief lands every time, and the ending earns its catharsis. But you can feel the tonal seam. The script also telegraphs certain reveals a beat or two early if you're paying close attention, which slightly deflates what should be gut-punch moments. Comparable films like Us and Hereditary have similar issues with third acts, so it's not a dealbreaker, just worth noting.",
+        "Get Out is streaming across various platforms right now and there's genuinely no good reason not to have seen it at this point. It's the rare horror film that functions as satire, as thriller, as social commentary, and as a genuinely scary piece of filmmaking all at once without any of those elements cancelling the others out. Peele doesn't mistake darkness for depth. He earns every bit of it. This is a film that stuck around in my head long after the credits rolled, in the best possible way."
+      ],
+      "images": [],
+      "verdict": "Get Out is the kind of film that makes you realise how low the bar usually is, and then clears it by a mile. 9/10.",
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg"
+      }
+    },
+    {
       "id": 1796402566851,
       "slug": "barbarian-review",
       "seoTitle": "Barbarian Review (2022) | WretVision",
