@@ -10,6 +10,32 @@
 
 const REVIEWS = [
     {
+      "id": 1796576024065,
+      "slug": "salems-lot-review",
+      "seoTitle": "Salem's Lot Review (1979) | WretVision",
+      "seoDescription": "Tobe Hooper's 1979 Salem's Lot is still one of the most genuinely unsettling vampire stories ever put on TV. Barlow floats to the window and that's all you n...",
+      "category": "movie",
+      "title": "Salem's Lot",
+      "year": 1979,
+      "director": "Unknown",
+      "runtime": "?? min",
+      "rating": "NR",
+      "genres": [
+        "Horror"
+      ],
+      "score": 8.5,
+      "featured": false,
+      "excerpt": "Tobe Hooper's 1979 Salem's Lot is still one of the most genuinely unsettling vampire stories ever put on TV. Barlow floats to the window and that's all you need to know.",
+      "body": [
+        "Salem's Lot turned up on TV in 1979 as a two-part miniseries and scared an entire generation into checking their bedroom windows. Tobe Hooper, fresh off The Texas Chain Saw Massacre, took Stephen King's small-town vampire novel and did something most horror adaptations fumble completely: he let the town breathe first. Jerusalem's Lot feels lived-in before it starts dying. You know these people. Their gossip, their grudges, their routines. So when the darkness starts eating into the edges, it actually means something. That patience is rare. Most horror jumps straight to the throat. This one earns it.",
+        "The image that broke a generation is still Ralphie Glick, pale and dead-eyed, drifting outside Danny's window in the fog, scratching at the glass. No music sting. No big buildup. Just a floating dead child and a scratching sound. It's deeply wrong in a way that CGI would never replicate. Practical stagecraft, old-school optical effects, committed performances from actors who play it completely straight. David Soul holds the centre as Ben Mears with quiet authority, and James Mason as Straker is one of the more underrated creepy supporting turns in horror history. Cool, precise, slightly off. Perfect casting.",
+        "The runtime is the honest problem. Across nearly three hours, there are stretches that drag in ways a tighter cut wouldn't allow. Some of the supporting characters get more screentime than their story threads justify, and a few scenes in the second half feel like they're filling time before the finale rather than building toward it. The 2004 miniseries remake tried to address some of this with a bigger budget and Rob Lowe, and it's not unwatchable, but it's also nowhere near as atmospheric as Hooper's version. The new 2024 film adaptation has had its own troubled journey, which makes revisiting this original feel even more necessary.",
+        "Barlow himself is the final trump card. Hooper ditched King's charming European villain and went full Nosferatu, taloned and silent and genuinely monstrous. It's a bold call that divided readers of the novel and absolutely paid off on screen. That creature doesn't negotiate. It doesn't seduce. It just takes. Available across various streaming platforms depending on your region, Salem's Lot 1979 holds up better than most horror from its era and honestly better than most horror from the last decade too. It's not flawless, but the things it gets right it gets profoundly right."
+      ],
+      "images": [],
+      "verdict": "Salem's Lot 1979 is old-school dread done with patience and craft, and that floating kid at the window still earns its place among the most effective horror images ever committed to screen."
+    },
+    {
       "id": 1796489608085,
       "slug": "get-out-review",
       "seoTitle": "Get Out Review (2017) | WretVision",
