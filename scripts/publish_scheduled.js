@@ -29,7 +29,15 @@ if (!Array.isArray(scheduledList) || scheduledList.length === 0) {
   process.exit(0);
 }
 
-console.log(`Publishing ${scheduledList.length} scheduled review(s)...`);
+const today = new Date().toISOString().slice(0, 10);
+const due = scheduledList.filter(item => !item.publishOn || item.publishOn <= today);
+const pending = scheduledList.filter(item => item.publishOn && item.publishOn > today);
+if (due.length === 0) {
+  console.log('No reviews are due.');
+  process.exit(0);
+}
+
+console.log(`Publishing ${due.length} scheduled review(s)...`);
 
 let reviewsJs = fs.readFileSync(reviewsFile, 'utf8');
 const isCrlf = reviewsJs.includes('\r\n');
@@ -42,7 +50,7 @@ if (!reviewsJs.includes(target)) {
 }
 
 // Convert each review object to formatted JSON with 4-space indent
-const formattedEntries = scheduledList.map(item => {
+const formattedEntries = due.map(({ publishOn, ...item }) => {
   const jsonStr = JSON.stringify(item, null, 4);
   return jsonStr.split(/\r?\n/).map(line => '    ' + line).join(newline);
 }).join(',' + newline) + ',' + newline;
@@ -52,6 +60,5 @@ reviewsJs = reviewsJs.replace(target, target + formattedEntries);
 fs.writeFileSync(reviewsFile, reviewsJs, 'utf8');
 console.log('Successfully injected scheduled reviews into reviews.js');
 
-// Clear scheduled_reviews.json
-fs.writeFileSync(scheduledFile, '[]\n', 'utf8');
-console.log('Cleared scheduled_reviews.json');
+fs.writeFileSync(scheduledFile, JSON.stringify(pending, null, 2) + '\n', 'utf8');
+console.log(`Kept ${pending.length} future review(s) in the queue.`);
