@@ -10,6 +10,46 @@
 
 const REVIEWS = [
     {
+        "id": 1796679447000,
+        "slug": "blade-runner-2099-season-1-episode-4-review",
+        "seoTitle": "Blade Runner 2099 Season 1 Episode 4 Review | WretVision",
+        "seoDescription": "Blade Runner 2099 Season 1 Episode 4 review. Strong memory archivist opening, Mad Max-style bandits, Marek's abrupt death, and wooden acting tanking the momentum.",
+        "category": "tv",
+        "title": "Blade Runner 2099 (Season 1, Episode 4)",
+        "year": 2026,
+        "director": "Marcela Said",
+        "runtime": "52 min",
+        "rating": "TV-MA",
+        "genres": [
+            "Sci-Fi & Fantasy",
+            "Drama",
+            "Crime"
+        ],
+        "score": 3.5,
+        "featured": true,
+        "pinnedUntil": "2026-12-14",
+        "series": "Blade Runner 2099",
+        "season": 1,
+        "episode": 4,
+        "episodeTitle": "Memory, Hither Come",
+        "excerpt": "Memory, Hither Come opens with the best ten minutes the show has pulled off yet, then collapses into Mad Max bandits, wooden acting, and a bafflingly abrupt end to a three-episode manhunt.",
+        "body": [
+            "Memory, Hither Come actually starts out strong. For the first ten or twelve minutes, I was locked in. The episode introduces this memory archivist, basically a librarian hoarding old memories inside an isolated, fortified compound in Mexico City, and it is easily the most interesting idea Blade Runner 2099 has put on screen so far. I really liked the setup with those sealed, enclosed doors that nobody is supposed to be able to breach. Then Marek breaks straight into the place anyway, which made me laugh a little because apparently anything is possible in this world when the plot needs a door opened.",
+            "Once Marek gets inside, though, the wheels come off fast. We find out he is hunting for an old Eldon Tyrell memory device that could let Replicants live longer and beat their built-in expiration date, which is a solid sci-fi hook on paper. The problem is who he brought with him. Marek is rolling with this weird crew of bandits who feel completely out of place in a Blade Runner show. They look and act like they wandered off a Mad Max set instead of a noir cyberpunk thriller, and the woman in that group is overacting every single line like she is auditioning for a completely different genre.",
+            "From there, the whole raid turns into a messy, half-baked standoff. Marek and his crew demand the memory tech, the archivist tells them he does not know anything, and the guy's wife comes downstairs right into the middle of it and has an awful day. She runs straight into the wrong crowd, gets slammed into a pillar, and goes down knocked out cold. Around the same time, Cora and Olwen pop up on cue after tracking Marek out of episode three, and you expect the whole confrontation to finally pay off three hours of buildup.",
+            "Instead, the climax makes almost no sense. Marek and Olwen had history, they were basically together, and you slowly realize he is putting himself through all of this so she can stay alive longer. Her response is basically to shrug and hit him with a cold 'we all die' because she is a Replicant and does not do feelings. They start struggling, Cora thinks Marek is a threat, and she shoots him dead on the spot. Just like that, he is gone. Zero real reaction from Olwen, zero weight to the kill, and zero resolution on what happens to the memory archivist or his wife lying unconscious by the pillar. Is she alive? Is she dead? Does the librarian even survive the night? The show does not care enough to tell you. Cora and Olwen just walk back out, hop in their car, and drive off.",
+            "That ending left me staring at the screen wondering what the point of the last three episodes even was. We spent three whole hours chasing Marek at all costs, hearing about how finding him was the entire mission, and then they kill him in two minutes and immediately go right back to driving through the sunset chasing the memory guy instead. Why not team up? They could have worked together as a trio, actually used the one guy who had a personal reason to find Tyrell's tech, and built some real friction inside that group. Killing him off like a disposable side character just feels jarring and lazy.",
+            "The other huge headache is the acting, which is somehow getting harder to ignore every week. I get the excuse that Replicants are supposed to be cold and emotionless, fine, except Hunter Schafer's character Cora is a human pretending to be a Replicant, and she plays every scene just as wooden and flat as everyone else. Even worse, Olwen literally says in the car that she has never seen a Replicant get emotional about another person before. How does that not set off every alarm bell in her head? If you are a lethal Replicant Blade Runner and you suspect the partner sitting next to you is a human infiltrator faking her badge, you kill her on the spot. That is what Replicants do. Instead, the script just glides right past it, probably saving the big 'I knew you were human' moment for the finale so they can force some neat reconciliation.",
+            "Visually, I still cannot fault the craft. The cinematography, the lighting, and the scale of this world still look gorgeous, and the opening stretch at the archive genuinely had me hooked. Everything after those first twelve minutes drops straight off a cliff into a 3.5 out of 10 shitshow. The next episode is called My Lord, and after burning their main manhunt halfway through the season for shock value, I have no clue where this story even thinks it is going."
+        ],
+        "images": [],
+        "verdict": "3.5/10: A strong opening ten minutes at the memory archive collapses into Mad Max bandits, wooden acting, and a bafflingly abrupt end to a three-episode manhunt.",
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
+        }
+    },
+    {
       "id": 1796679104668,
       "slug": "the-void-review",
       "seoTitle": "The Void Review (2016) | WretVision",
@@ -69,7 +109,11 @@ const REVIEWS = [
             "The middle could’ve been tighter, but the return to shore is what makes Triangle an 8 for me. I’d almost had enough of watching things repeat, and then the movie gave me a reason to think about the opening all over again. It’s weird, it’s clever, and it’s still a pretty unique horror movie."
         ],
         "images": [],
-        "verdict": "The time loop wears thin at sea, then Jess gets back to shore and makes the whole movie worth thinking through again."
+        "verdict": "The time loop wears thin at sea, then Jess gets back to shore and makes the whole movie worth thinking through again.",
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/cRlMrbc4Iof7vN0ZqHwJnMBYBLi.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/9wNgQTtCuzVoKEX3SeCgGzHZ9vU.jpg"
+        }
     },
     {
       "id": 1796576024065,
@@ -79,8 +123,8 @@ const REVIEWS = [
       "category": "movie",
       "title": "Salem's Lot",
       "year": 1979,
-      "director": "Unknown",
-      "runtime": "?? min",
+      "director": "Tobe Hooper",
+      "runtime": "184 min",
       "rating": "NR",
       "genres": [
         "Horror"
@@ -95,7 +139,11 @@ const REVIEWS = [
         "Barlow himself is the final trump card. Hooper ditched King's charming European villain and went full Nosferatu, taloned and silent and genuinely monstrous. It's a bold call that divided readers of the novel and absolutely paid off on screen. That creature doesn't negotiate. It doesn't seduce. It just takes. Available across various streaming platforms depending on your region, Salem's Lot 1979 holds up better than most horror from its era and honestly better than most horror from the last decade too. It's not flawless, but the things it gets right it gets profoundly right."
       ],
       "images": [],
-      "verdict": "Salem's Lot 1979 is old-school dread done with patience and craft, and that floating kid at the window still earns its place among the most effective horror images ever committed to screen."
+      "verdict": "Salem's Lot 1979 is old-school dread done with patience and craft, and that floating kid at the window still earns its place among the most effective horror images ever committed to screen.",
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/yaztNZUErjSmrVsuXEZiuIVyVj2.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/gtpcM2uLLo99mL4Z7OntpCoWqEi.jpg"
+      }
     },
     {
       "id": 1796489608085,

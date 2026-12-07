@@ -609,10 +609,12 @@ const HORROR_VAULT = [
     "title": "Salem's Lot",
     "year": 1979,
     "decade": "1970s",
+    "director": "Tobe Hooper",
+    "runtime": "184 min",
     "status": "watched",
     "note": "",
     "id": 57,
-    "poster": "https://image.tmdb.org/t/p/w342/vCUpo94Qm6DhV5fkQF4xMPsKCP8.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/yaztNZUErjSmrVsuXEZiuIVyVj2.jpg"
   },
   {
     "title": "Byzantium",
