@@ -10,6 +10,38 @@
 
 const REVIEWS = [
     {
+      "id": 1796679104668,
+      "slug": "the-void-review",
+      "seoTitle": "The Void Review (2016) | WretVision",
+      "seoDescription": "The Void is grimy, committed Lovecraftian horror that earns its cult status, practical effects that belong in a museum, even if the story loses its grip.",
+      "category": "movie",
+      "title": "The Void",
+      "year": 2016,
+      "director": "Jeremy Gillespie",
+      "runtime": "90 min",
+      "rating": "NR",
+      "genres": [
+        "Mystery",
+        "Horror",
+        "Science Fiction"
+      ],
+      "score": 7.5,
+      "featured": false,
+      "excerpt": "The Void is grimy, committed Lovecraftian horror that earns its cult status, practical effects that belong in a museum, even if the story loses its grip.",
+      "body": [
+        "The Void from 2016 opens with murder on a dirt road and doesn't stop to explain itself. That's the right call. Directors Jeremy Gillespie and Steven Kostanski aren't interested in handholding you through a mythology dump. You're dropped into a rural hospital surrounded by robed cultists, with a cop, a handful of patients, and a staff that starts doing things people shouldn't do. It's claustrophobic from the first frame. The film wears its Lovecraft and Carpenter influences openly, and I mean Carpenter at his most unhinged, The Thing and Prince of Darkness specifically. That's not a criticism. When you're borrowing from the best, you better bring something to the table, and The Void mostly does.",
+        "The practical effects are the reason to watch this. Full stop. Funded partly through crowdfunding, the creature work here is legitimately astonishing for the budget. There are moments in the basement and the climax where you're staring at something genuinely wrong-looking, something that doesn't move the way it should, and your brain just rejects it on instinct. That's the goal. That's what Carpenter's era understood and what most modern horror has completely abandoned in favour of shiny CGI nonsense. The atmosphere is thick and oppressive throughout. It's dark, it smells like dread, and when the cult stuff starts escalating, the film finds a genuinely unsettling rhythm.",
+        "It's not all clean though. The characters are thin. Not offensively so, but you're not going to remember their names two days later. The emotional core the film tries to build around the cop and his estranged wife feels underdeveloped, like a draft that didn't get a second pass. The third act also goes places that are ambitious enough that you respect the swing, but it overloads the mythology a bit. You're suddenly being asked to track cosmological horror logic while the film's visual chaos is peaking, and those two things don't quite sync. Some viewers will find it incoherent. I found it slightly sloppy but forgivable.",
+        "Streaming on various platforms, The Void is worth hunting down if you're a horror fan who's tired of safe, committee-approved genre films. It sits in a lineage with The Thing and Event Horizon, films that understood biological horror and wrongness as a feeling rather than a plot point. It doesn't fully nail the landing, the character work lets it down and the story frays at the edges, but the commitment is total and the craft in those effects sequences is something you don't forget. 7.5 out of 10."
+      ],
+      "images": [],
+      "verdict": "Grimy, ambitious Lovecraftian horror with practical effects that shame films ten times its budget, held back only by characters too thin to carry the weight the ending demands.",
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/5UYFGPDGFIPGlO4vU1dqzJi3MNd.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/oZwwwezJFlHmQGBRJDLmENXwOIt.jpg"
+      }
+    },
+    {
         "id": 1796587209819,
         "slug": "triangle-review",
         "seoTitle": "Triangle Review (2009) | WretVision",
