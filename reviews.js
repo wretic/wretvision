@@ -10,6 +10,37 @@
 
 const REVIEWS = [
     {
+      "id": 1796760400927,
+      "slug": "wolf-man-review",
+      "seoTitle": "Wolf Man Review (2025) | WretVision",
+      "seoDescription": "Wolf Man 2025 had every ingredient to be something genuinely unsettling. It wasted most of them.",
+      "category": "movie",
+      "title": "Wolf Man",
+      "year": 2025,
+      "director": "Leigh Whannell",
+      "runtime": "103 min",
+      "rating": "R",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "score": 4.0,
+      "featured": false,
+      "excerpt": "Wolf Man 2025 had every ingredient to be something genuinely unsettling. It wasted most of them.",
+      "body": [
+        "Leigh Whannell made The Invisible Man work by keeping it grounded, personal, and genuinely tense. So when his name got attached to a Wolf Man remake, there was real reason to pay attention. The setup isn't bad either. A family retreats to a remote Oregon farmhouse, something stalks them in the dark, and the father starts changing in ways that are hard to explain. That's a solid foundation. Body horror, isolation, a family fracturing under pressure. There's a version of this film that's brutal and sad and genuinely frightening. This isn't quite that version.",
+        "Christopher Abbott is doing real work here and it's almost enough to hold the whole thing together. His physical performance during the transformation scenes is committed in a way that deserves a better film around it. You can see him actually trying to inhabit what it feels like to lose yourself from the inside out. The practical effects on his body are decent, occasionally impressive. Julia Garner is solid too, though the script doesn't give her nearly enough to do beyond react and survive. When those two are in the same scene and the film slows down enough to breathe, you catch glimpses of what this could have been.",
+        "The pacing is where it really starts to fall apart. The second act drags badly. There's a stretch in the middle where nothing meaningfully escalates and the film seems to mistake mood lighting for atmosphere. Dread has to be earned through accumulation, through small wrongnesses building on each other. Wolf Man just sort of sits in its setting without working the tension. The wolf design itself is divisive and honestly not in a good way. It leans heavily CGI in key moments and it takes you right out of the film when it does. Compared to something like An American Werewolf in London, which still looks better forty years later, it's a rough comparison to invite.",
+        "And then there's the ending. It pulls back. It softens something that the film spent its entire runtime building toward, and it feels like a decision made in a boardroom rather than by people who believed in the story they were telling. I'd rather a horror film commit to something uncomfortable and lose half its audience than blink at the last second. Wolf Man 2025 is streaming on various platforms now and it's not a total write-off. It's watchable. Abbott alone makes it worth something. But Whannell's proven he can do better, and this one lands with a thud where it should have drawn blood. 4/10."
+      ],
+      "images": [],
+      "verdict": "A wasted opportunity from a director who absolutely knows how to do this, undone by soft choices and a CGI wolf that Universal should be embarrassed by.",
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/wpSDzTBfF0Eeo5lzu2w9FTujGqd.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/wwARk7hRIfHfh2n2ubN6N7lvTne.jpg"
+      }
+    },
+    {
         "id": 1796587209820,
         "slug": "clayface-review",
         "seoTitle": "Clayface Review (2026) | WretVision",
