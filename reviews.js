@@ -69,7 +69,11 @@ const REVIEWS = [
         ],
         "images": [],
         "verdict": "The transformation feels rushed in places, but the body horror and Tom Rhys Harries make this my favorite DCU movie so far.",
-        "runtime": "108 min"
+        "runtime": "108 min",
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
+        }
     },
     {
         "id": 1796679447000,
