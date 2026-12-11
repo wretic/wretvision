@@ -24,7 +24,7 @@ const REVIEWS = [
         "Drama",
         "Crime"
       ],
-      "score": null,
+      "score": 4,
       "featured": false,
       "series": "Blade Runner 2099",
       "season": 1,
