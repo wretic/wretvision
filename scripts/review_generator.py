@@ -17,8 +17,6 @@ from pathlib import Path
 
 import anthropic
 
-from humanize import process_review_text
-
 # ── Paths ─────────────────────────────────────────────────────────────────────
 ROOT        = Path(__file__).parent.parent
 DATA        = ROOT / "data"
@@ -310,9 +308,9 @@ def build_review_entry(category, item, parsed):
     existing  = get_existing_slugs()
     slug      = unique_slug(base_slug, existing)
 
-    clean_excerpt = process_review_text(parsed.get("excerpt", ""))
-    clean_body    = [process_review_text(p) for p in parsed.get("paragraphs", [])]
-    clean_verdict = process_review_text(parsed.get("verdict", ""))
+    clean_excerpt = parsed.get("excerpt", "")
+    clean_body    = parsed.get("paragraphs", [])
+    clean_verdict = parsed.get("verdict", "")
 
     year_suffix  = f" ({year})" if year else ""
     seo_title    = f"{full_title} Review{year_suffix} | WretVision"
@@ -564,4 +562,4 @@ def main():
     print("Done!")
 
 if __name__ == "__main__":
-    main()
+    sys.exit("Legacy automatic generation is disabled. Schedule an approved review instead.")
