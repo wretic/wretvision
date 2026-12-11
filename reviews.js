@@ -10,6 +10,41 @@
 
 const REVIEWS = [
     {
+      "id": 1797014514754,
+      "slug": "blade-runner-2099-season-1-episode-6-review",
+      "seoTitle": "Blade Runner 2099 Season 1 Episode 6 Review | WretVision",
+      "seoDescription": "A review of Kill the Killers, where a surprising discovery about Helena gives Cora some answers and the hunt for Tyrell’s memory keeps going.",
+      "category": "tv",
+      "title": "Blade Runner 2099 (Season 1, Episode 6)",
+      "year": 2026,
+      "director": "Karena Evans",
+      "rating": "TV-MA",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Crime"
+      ],
+      "score": null,
+      "featured": false,
+      "series": "Blade Runner 2099",
+      "season": 1,
+      "episode": 6,
+      "episodeTitle": "Kill the Killers",
+      "excerpt": "I thought this one was more of the same, honestly. There are a couple of things that actually move the story along, and one reveal did surprise me.",
+      "body": [
+        "Spoilers through Episode 6.",
+        "I thought this one was more of the same, honestly. There are a couple of things that actually move the story along, and one reveal did surprise me. But just when it feels like we’re getting somewhere, the show gives us another reason to keep chasing the same thing.",
+        "Last episode, Olwen finally found out Cora was human. The reason she still needs her is that Cora knows where Helena might’ve hidden Tyrell’s memory, which could give Olwen more time to live. So they go back to the place where Helena raised Cora and Elias. Finding out Helena was a Nexus-1 actually got me. Then Cora realizes Julius, another Nexus-1, was the guy she saw throw Helena off the cliff. She’d grown up thinking a Blade Runner killed her mom, and now the guy who actually did it is right there looking for the same thing he came for back then.",
+        "Cora works out that Helena gave her the memory in the bag she left behind when she and Elias were kids. She swims out, finds it, and barely gets back to shore before Clotilde takes it off her. I thought Amy Lennox was overacting so much in that fight that it was hard to take her seriously. And after finally getting an answer about Helena, I could’ve done without going straight back to, okay, who’s got the memory now?",
+        "That shot of Olwen looking up from the bottom of the well actually made me laugh. It looked like The Ring. The other funny bit comes after she gets out. Cora spots Helena’s goat, and Olwen says she’s never seen one before. Then Olwen says, “I want more life,” and Cora tells her, “We’ll get you more.” I get what they’re going for. There’s still stuff out there Olwen hasn’t seen, even something as ordinary as a goat. It just felt weird hearing it from someone who spends so much of the show looking like she doesn’t have a single fucking emotion.",
+        "The Helena reveal worked for me because it actually changed how I understood what had happened to Cora. I wish the rest of the episode had that same sense of getting somewhere. As it is, I came away from it going, eh."
+      ],
+      "images": [],
+      "media": {
+        "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg"
+      }
+    },
+    {
       "id": 1796951766318,
       "slug": "annihilation-review",
       "seoTitle": "Annihilation Review (2018) | WretVision",
