@@ -10,6 +10,42 @@
 
 const REVIEWS = [
     {
+        "id": 1797023132251,
+        "slug": "blade-runner-2099-season-1-episode-7-review",
+        "seoTitle": "Blade Runner 2099 Season 1 Episode 7 Review | WretVision",
+        "seoDescription": "The Deckard callback works and Julius gets more interesting, but Yahya’s death feels rushed.",
+        "category": "tv",
+        "title": "Blade Runner 2099 (Season 1, Episode 7)",
+        "year": 2026,
+        "director": "Ariel Kleiman",
+        "rating": "TV-MA",
+        "genres": [
+            "Sci-Fi & Fantasy",
+            "Drama",
+            "Crime"
+        ],
+        "score": null,
+        "featured": false,
+        "series": "Blade Runner 2099",
+        "season": 1,
+        "episode": 7,
+        "episodeTitle": "One More Kiss, Dear",
+        "excerpt": "The Deckard callback works and Julius gets more interesting, but Yahya’s death feels rushed.",
+        "body": [
+            "Spoilers through Episode 7.",
+            "Episode 7 has a couple of things I wanted to see more of in Blade Runner 2099. There’s a callback to the original that actually does something for the story, and Julius gets a scene that makes him a more interesting antagonist. Then there’s Yahya, who’s been a problem for Cora for a while, and once the show finally deals with him, it’s over almost as soon as it happens.",
+            "The callback I liked is Julius going through Tyrell’s memory. The way he moves around inside the image takes you right back to Deckard working his way through that photograph in the original Blade Runner. Here, Julius is looking at the room where he and Helena were brought out of their incubation sacs. He notices that the room couldn’t have been where they were made, so he keeps looking. I like that there’s a reason for the show to bring this back. You get to follow what Julius is looking at and see him work something out. Finding out Helena was a Nexus-1 surprised me last episode, and now we get to see part of what she and Julius came from.",
+            "Back in the city, Cora takes an injured Olwen to Bebeto’s place, where Elias is staying. Elias doesn’t want a Blade Runner there, and later, when Cora tells him that Helena was a replicant too, he doesn’t want to believe her. They both grew up with the same woman, and now they want different things from what she left them. Cora wants to help Olwen live. Elias wants her to bring the memory back to Ray so they can work out how to kill replicants.",
+            "Yahya catches up with them and questions Elias about Cora. Elias refuses to give him her real name, and Cora shoots Yahya before he can get it out of him. I get why she does it. What felt rushed was how quickly we went from Yahya being a threat to the two of them having to move on. Elias does get a moment to tell Cora he wasn’t going to give her up, but I wanted a little more room for that exchange. It reminded me of how abruptly the Marek hunt ended. You spend all that time with a character hanging over the story, and then they’re gone and we’re onto the next thing.",
+            "Julius and Clotilde get the scene I wanted more from. I thought Amy Lennox was doing way too much in the fight with Cora last episode. Here, Clotilde has a pretty simple question. Julius promised he could make her a Nexus-1, so what does he actually have to do to her? He starts explaining it with a moth, and she keeps asking what’s going to happen to her. Fair question. Then she tells him she doesn’t want it, and he breaks her neck anyway.",
+            "That’s where Julius gets more interesting to me. Up to that point, he can talk about giving replicants a future and making them what he thinks they should’ve been. Clotilde is the person who’s been helping him get there. She wants more time, and the moment she says she doesn’t want what he’s about to do to her, he goes ahead anyway. That tells me more about Julius than another explanation of what’s in the memory ever could."
+        ],
+        "images": [],
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg"
+        }
+    },
+    {
       "id": 1797014514754,
       "slug": "blade-runner-2099-season-1-episode-6-review",
       "seoTitle": "Blade Runner 2099 Season 1 Episode 6 Review | WretVision",
