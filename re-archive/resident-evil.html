@@ -690,13 +690,10 @@
     border-top: 1px solid rgba(139,26,26,0.16);
   }
 
-  .wanted-card-announced { display: block; text-decoration: none; }
-  .wanted-card-announced:focus-visible { outline: 2px solid #e8d5b0; outline-offset: 3px; }
-  .wanted-footer-announced { color: #b6cba3; }
-  .cv001-text { overflow-y: auto !important; }
-  .cv001-preview a { color: #721f1b; text-underline-offset: 0.18em; }
-  .cv001-preview summary { cursor: pointer; margin-bottom: 10px; }
-  .cv001-trailer { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #080706; margin-bottom: 10px; }
+  .veronica-status { color: #b6cba3; font-size: 0.75em; white-space: nowrap; }
+  .veronica-preview iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; background: #080706; }
+  .veronica-preview a { color: inherit; text-underline-offset: 0.18em; }
+  .veronica-preview h2 { margin: 1.5em 0 0.6em; }
 
   /* === WANTED FILE PAGE === */
   #page-wanted {
@@ -4984,6 +4981,18 @@
         </div>
       </a>
 
+      <a class="game-card" href="#resident-evil-veronica" data-cat="remake">
+        <div class="card-face">
+          <div class="card-slot">20</div>
+          <div class="card-cat-tag remake">Remake</div>
+          <img class="card-cover" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1796970339" alt="Resident Evil Veronica">
+        </div>
+        <div class="card-info">
+          <div class="card-title">Resident Evil Veronica</div>
+          <div class="card-score veronica-status"><span aria-hidden="true">✅</span> Fall 2027</div>
+        </div>
+      </a>
+
     </div><!-- /grid -->
 
     <p style="text-align:center;font-size:10px;letter-spacing:0.18em;color:rgba(232,213,176,0.28);margin-top:28px;text-transform:uppercase;position:relative;z-index:6;">Click a slot to view the full review file</p>
@@ -5115,7 +5124,7 @@
 
   <div class="wanted-grid">
 
-    <a class="wanted-card wanted-card-announced" href="#resident-evil-veronica">
+    <div class="wanted-card" onclick="openWantedFile('01')">
       <div class="wanted-card-header">
         <span class="wanted-case-num">Case File #001</span>
         <span class="wanted-priority critical">Priority: Critical</span>
@@ -5123,8 +5132,8 @@
       <div class="wanted-stamp-zone">
         <div class="wanted-stamp">Code Veronica<br>Remake</div>
       </div>
-      <div class="wanted-footer wanted-footer-announced"><span aria-hidden="true">✅</span> Announced · Fall 2027</div>
-    </a>
+      <div class="wanted-footer">Status: Open Investigation</div>
+    </div>
 
     <div class="wanted-card" onclick="openWantedFile('02')">
       <div class="wanted-card-header">
@@ -5616,7 +5625,9 @@
   };
 
   // ── SPA: Render a review page ─────────────────────────────────────────────
-  var _slotOrder = ['01','02','03','04','05','06','07','08','09','10','11','12','13','14','15','16','17','18','19'];
+  _reviews['20'] = {"title":"Resident Evil Veronica","year":"Announced · Fall 2027","released":"Fall 2027","genre":"Survival Horror","cover":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1796970339","platforms":"PS5, Xbox Series X|S, Switch 2, Steam","perspective":"Third person","preview":"<h2>Reveal trailer</h2><iframe class=\"cv001-trailer\" src=\"https://www.youtube-nocookie.com/embed/uxUMXniTfjM\" title=\"Resident Evil Veronica reveal trailer\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"encrypted-media; picture-in-picture; web-share\" allowfullscreen></iframe><p><a href=\"https://www.youtube.com/watch?v=uxUMXniTfjM\">Watch the reveal trailer on YouTube</a></p><p>I knew it was a <em>Resident Evil</em> game just by looking at it. You can really see the RE Engine. What I didn’t know was which game it was. You’re looking around an apartment in Paris in first person, and then you catch part of that jacket and go, <em>Oh, this has to be Claire Redfield.</em> When the title came up, I was really happy. I’ve wanted to play <em>Code: Veronica X</em> for years, and I was always hoping they’d remake it.</p><p>I’ve watched gameplay of the original, but I’ve never played it myself. What I remembered was Claire ending up in prison on Rockfort Island. The original does show her getting captured in Paris in the opening cinematic, but Rockfort is where you take control of her. So it was cool seeing the reveal trailer spend more time in Paris before she gets to the island. And that first-person view works for the reveal. You get a little time to figure out who you’re looking through before they show you her face. The game itself is still third person.</p><p>One of the biggest things that put me off playing the original was hearing about the item box and the character switches. If you leave the wrong stuff in Claire’s inventory before the game switches to Chris, he can’t just pull it out of the item box. You can leave yourself short on weapons or ammo for fights later on, and that was one of those things where I went, yeah, I’ll wait until they remake it. I know some of the original looks kind of cheesy, too, but I’ve always wanted to see that part of Claire’s story for myself. It picks up three months after Raccoon City, after <em>Resident Evil 2</em> and <em>3</em> and before <em>4</em>. Claire is still looking for Chris, and that’s a big part of why I wanted this remake in the first place.</p><p>I think Claire looks amazing here, although her face looks quite different from the <em>Resident Evil 2</em> remake. I know they can update the model, and that’s fine. It just looks like she got a few years older in three months. That was the first thing I noticed once I got a proper look at her. Overall, though, I’m just really happy this game exists. I’ve wanted to play this story for a long time, and now I’m curious what they’re going to do with it.</p><h2>Second trailer</h2><iframe class=\"cv001-trailer\" src=\"https://www.youtube-nocookie.com/embed/6sOCTAhI3aM\" title=\"Resident Evil Veronica second trailer\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"encrypted-media; picture-in-picture; web-share\" allowfullscreen></iframe><p><a href=\"https://www.youtube.com/watch?v=6sOCTAhI3aM\">Watch the second trailer on YouTube</a></p><p>I’m usually pretty stoic about this stuff, but I was actually really satisfied with what I saw here. We get a little bit of third-person gameplay at the end, and it looks dark and grim. I love how creepy the zombies look. From the gameplay I’d watched of the original, there was always some cheesy bit in there, like Steve checking Claire out when she bends over. I get what they were going for back then, but I like that this looks more serious. It’s got the feel I want from a survival horror game set on an island.</p><p>When Claire’s by the car and that young guy comes up, that’s Steve Burnside. You don’t get a good look at his face, but the voice alone sounds different. From what I’d seen of the original, Steve was an annoying teenager who wouldn’t leave Claire alone, and that voice didn’t help. I’m really happy with what we heard here. I hope he’s more grounded this time, and if we get to play as him again, I’d like him to feel a bit more badass. He had a tragic ending in the original. Part of me wonders if there’ll be a way to save him this time, but my guess is they’ll stick to the story and give him more room before they get there.</p><p>The one thing I’m still wondering about is how open the island will be. I’ve read talk about riding a bike between sections. If that’s in there, I think it could be cool. I’m fine with being able to check out a few buildings or take a detour. For me, though, <em>Resident Evil</em> is linear with a bit of exploration. I don’t want to take a completely different route and then sit there going, ‘Where do I have to go now?’ If it’s like <em>Resident Evil 4 Remake</em>, where there’s a clear way forward and you can still look around, I’m absolutely fine with that. That little bit at the end was enough to show how it looks when you’re playing. I’d like to see ten or fifteen minutes of Claire actually getting around the island before I know how it feels.</p><p>I’m also curious what they’ll do with the Ashford twins. I hope they keep what makes them weird and go a little easier on the cheese. There are people who worked on the <em>Resident Evil 2</em> and <em>4</em> remakes working on this one, which gives me a good feeling about it. I want to see them expand the story and make the characters feel more grounded while keeping the parts that make it <em>Veronica</em>. So far, I really like what they’ve shown.</p><p><em>Actual review coming once the game drops and I’ve played it. For now, this is my opinion based on what I’ve seen in the two trailers.</em></p>"};
+
+  var _slotOrder = ['01','02','03','04','05','06','07','08','09','10','11','12','13','14','15','16','17','18','19','20'];
 
   function renderReview(slot) {
     const r = _reviews[slot];
@@ -5624,7 +5635,7 @@
     const musicLabel = window._musicMuted ? '&#9834; BGM OFF' : '&#9834; BGM ON';
     const musicCls   = window._musicMuted ? 'music-btn muted' : 'music-btn';
     const sub   = r.subtitle ? '<div class="review-game-subtitle">' + r.subtitle + '</div>' : '';
-    const paras = r.review.map(function(p){ return '<p>' + p + '</p>'; }).join('');
+    const paras = r.preview || r.review.map(function(p){ return '<p>' + p + '</p>'; }).join('');
 
     // Next and prev games in sequence (both wrap around)
     var idx      = _slotOrder.indexOf(slot);
@@ -5663,9 +5674,9 @@
               '<div class="review-game-title">' + r.title + '</div>' +
               sub +
               '<div class="review-game-year">' + r.year + '</div>' +
-              '<span class="review-stars">' + r.stars + '</span>' +
+              (r.preview ? '' : '<span class="review-stars">' + r.stars + '</span>' +
               '<div class="review-score-stamp' + (r.scoreClass ? ' ' + r.scoreClass : '') + '">' + r.score + '</div>' +
-              '<div class="review-pull-quote">' + r.quote + '</div>' +
+              '<div class="review-pull-quote">' + r.quote + '</div>' ) +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -5678,16 +5689,16 @@
         '<div class="review-body-section">' +
         '<div class="review-main">' +
           '<div class="review-text-col">' +
-            '<h2 class="review-section-header">The Review</h2>' +
-            '<div class="review-body-text">' + paras + '</div>' +
-            '<div class="review-verdict-box">' +
+            '<h2 class="review-section-header">' + (r.preview ? 'Trailer Impressions' : 'The Review') + '</h2>' +
+            '<div class="review-body-text' + (r.preview ? ' veronica-preview' : '') + '">' + paras + '</div>' +
+            (r.preview ? '' : '<div class="review-verdict-box">' +
               '<div class="verdict-score' + (r.scoreClass ? ' ' + r.scoreClass : '') + '">' + r.score + '</div>' +
               '<div class="verdict-divider"></div>' +
               '<div class="verdict-text">' +
                 '<div class="verdict-label">Final Verdict</div>' +
                 '<div class="verdict-summary">' + r.verdict + '</div>' +
               '</div>' +
-            '</div>' +
+            '</div>' ) +
             '<div class="nav-file-row">' +
               '<button class="next-file-btn" onclick="navigateTo(\'' + prevSlot + '\')">' +
                 '<span class="next-file-label">&#9668; Prev File</span>' +
@@ -5706,9 +5717,9 @@
             '<div class="sidebar-item"><span class="sidebar-label">Publisher</span><span class="sidebar-value">Capcom</span></div>' +
             '<div class="sidebar-item"><span class="sidebar-label">Genre</span><span class="sidebar-value">' + r.genre + '</span></div>' +
             '<div class="sidebar-item"><span class="sidebar-label">Platforms</span><span class="sidebar-value">' + r.platforms + '</span></div>' +
-            '<div class="sidebar-item"><span class="sidebar-label">Play Time</span><span class="sidebar-value">' + r.playtime + '</span></div>' +
+            (r.preview ? '' : '<div class="sidebar-item"><span class="sidebar-label">Play Time</span><span class="sidebar-value">' + r.playtime + '</span></div>') +
             '<div class="sidebar-item"><span class="sidebar-label">Perspective</span><span class="sidebar-value">' + r.perspective + '</span></div>' +
-            '<div class="sidebar-item"><span class="sidebar-label">Save System</span><span class="sidebar-value">' + r.save + '</span></div>' +
+            (r.preview ? '' : '<div class="sidebar-item"><span class="sidebar-label">Save System</span><span class="sidebar-value">' + r.save + '</span></div>') +
           '</aside>' +
         '</div>' +
         '</div>' +
@@ -5721,6 +5732,11 @@
   var _pendingSlot = null;
 
   function _performSwap(slot) {
+    if (slot === '20' && window.location.hash !== '#resident-evil-veronica') {
+      history.replaceState(null, '', '#resident-evil-veronica');
+    } else if (slot !== '20' && window.location.hash === '#resident-evil-veronica') {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
     if (slot === 'hub') {
       document.getElementById('page-review').style.display = 'none';
       document.getElementById('page-hub').style.display = '';
@@ -5947,7 +5963,8 @@
     '16': 'Did not finish it. Same problems as the first game.',
     '17': 'The comeback the series needed. Genuinely terrifying.',
     '18': 'Cool setting, great atmosphere, slightly less focused than 7.',
-    '19': 'Strong return. Loved it. Just stop recycling old antagonists.'
+    '19': 'Strong return. Loved it. Just stop recycling old antagonists.',
+    '20': 'Reveal and second trailer impressions.'
   };
 
   const cards = Array.from(document.querySelectorAll('.game-card'));
@@ -6208,7 +6225,7 @@
       priority: 'critical',
       priorityLabel: 'Priority: Critical',
       report: [
-        'The most deserving remake in the franchise, and for years Capcom ignored it. The story is essential canon. Claire on Rockfort Island, the Ashford twins, Wesker returning, Chris showing up for the finale. All of it is franchise critical and none of it has been given the RE Engine treatment it deserves.',
+        'The most deserving remake in the franchise and Capcom keeps ignoring it. The story is essential canon. Claire on Rockfort Island, the Ashford twins, Wesker returning, Chris showing up for the finale. All of it is franchise critical and none of it has been given the RE Engine treatment it deserves.',
         'The original gameplay is dated in ways that the HD ports cannot fix. Fixed camera angles that sometimes work against the setting, inventory limitations that frustrate rather than challenge, controls that modern players will bounce off immediately. The potential of a full RE Engine rebuild with expanded locations, modernized controls and the full weight of the RE2 and RE4 Remake production quality applied to this story is genuinely exciting.',
         'Steve Burnside could be made into a character worth caring about from the start rather than just at the end. The Ashford twins could be genuinely terrifying. The Antarctic base could be something more than a momentum killer.',
         'This should have happened before RE3 Remake. The priority level on this file is critical and it has been critical for years.'
@@ -6361,18 +6378,12 @@
 
     if (num === '01') {
       var cvTextInner =
-        '<div class="cv001-title">Resident Evil Veronica</div>' +
-        '<div class="cv001-subtitle">Announced · Fall 2027</div>' +
-        '<div class="cv001-body cv001-preview">' +
-          '<iframe class="cv001-trailer" src="https://www.youtube-nocookie.com/embed/uxUMXniTfjM" title="Resident Evil Veronica reveal trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe><p><a href="https://www.youtube.com/watch?v=uxUMXniTfjM">Watch the reveal trailer on YouTube</a></p>' +
-          '<p><a href="https://www.youtube.com/watch?v=6sOCTAhI3aM">Second trailer</a></p>' +
-          '<p>Actual review coming when the game drops and I’ve played it.</p>' +
-          '<details><summary>Original investigator report</summary>' + reportHTML +
-            '<div class="cv001-evidence-safezone">' +
-              '<div class="cv001-evidence-head">Evidence Notes</div>' +
-              '<ul class="cv001-evidence-list">' + evidenceHTML + '</ul>' +
-            '</div>' +
-          '</details>' +
+        '<div class="cv001-title">Code Veronica Remake</div>' +
+        '<div class="cv001-subtitle">Investigator Report</div>' +
+        '<div class="cv001-body">' + reportHTML + '</div>' +
+        '<div class="cv001-evidence-safezone">' +
+          '<div class="cv001-evidence-head">Evidence Notes</div>' +
+          '<ul class="cv001-evidence-list">' + evidenceHTML + '</ul>' +
         '</div>';
       document.getElementById('page-wanted').classList.remove('re5002-page', 'ob003-page', 're1004-page', 're0005-page', 're6006-page');
       document.getElementById('page-wanted').classList.add('cv001-page');
@@ -6801,9 +6812,6 @@
       document.getElementById('page-wanted').style.display = 'none';
       document.getElementById('page-hub').style.display    = '';
       document.documentElement.classList.remove('wanted-open');
-      if (window.location.hash === '#resident-evil-veronica') {
-        history.replaceState(null, '', '#wanted');
-      }
       document.body.style.overflow = '';
       if (window.innerWidth > 900) unlockScroll();
       window.scrollTo(0, 0);
@@ -6841,11 +6849,7 @@
     }, 620);
   };
 
-  function openVeronicaFromHash() {
-    if (window.location.hash === '#resident-evil-veronica') window.openWantedFile('01');
-  }
-  window.addEventListener('hashchange', openVeronicaFromHash);
-  openVeronicaFromHash();
+  if (window.location.hash === '#resident-evil-veronica') _performSwap('20');
 
   // ── Fade-in when arriving at #wanted from external nav ────────────────────
   (function() {
