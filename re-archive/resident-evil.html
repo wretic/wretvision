@@ -690,6 +690,13 @@
     border-top: 1px solid rgba(139,26,26,0.16);
   }
 
+  .wanted-card-announced { display: block; text-decoration: none; }
+  .wanted-card-announced:focus-visible { outline: 2px solid #e8d5b0; outline-offset: 3px; }
+  .wanted-footer-announced { color: #b6cba3; }
+  .cv001-text { overflow-y: auto !important; }
+  .cv001-preview a { color: #721f1b; text-underline-offset: 0.18em; }
+  .cv001-preview summary { cursor: pointer; margin-bottom: 10px; }
+
   /* === WANTED FILE PAGE === */
   #page-wanted {
     height: 100vh;
@@ -5107,7 +5114,7 @@
 
   <div class="wanted-grid">
 
-    <div class="wanted-card" onclick="openWantedFile('01')">
+    <a class="wanted-card wanted-card-announced" href="#resident-evil-veronica">
       <div class="wanted-card-header">
         <span class="wanted-case-num">Case File #001</span>
         <span class="wanted-priority critical">Priority: Critical</span>
@@ -5115,8 +5122,8 @@
       <div class="wanted-stamp-zone">
         <div class="wanted-stamp">Code Veronica<br>Remake</div>
       </div>
-      <div class="wanted-footer">Status: Open Investigation</div>
-    </div>
+      <div class="wanted-footer wanted-footer-announced"><span aria-hidden="true">✅</span> Announced · Fall 2027</div>
+    </a>
 
     <div class="wanted-card" onclick="openWantedFile('02')">
       <div class="wanted-card-header">
@@ -6200,7 +6207,7 @@
       priority: 'critical',
       priorityLabel: 'Priority: Critical',
       report: [
-        'The most deserving remake in the franchise and Capcom keeps ignoring it. The story is essential canon. Claire on Rockfort Island, the Ashford twins, Wesker returning, Chris showing up for the finale. All of it is franchise critical and none of it has been given the RE Engine treatment it deserves.',
+        'The most deserving remake in the franchise, and for years Capcom ignored it. The story is essential canon. Claire on Rockfort Island, the Ashford twins, Wesker returning, Chris showing up for the finale. All of it is franchise critical and none of it has been given the RE Engine treatment it deserves.',
         'The original gameplay is dated in ways that the HD ports cannot fix. Fixed camera angles that sometimes work against the setting, inventory limitations that frustrate rather than challenge, controls that modern players will bounce off immediately. The potential of a full RE Engine rebuild with expanded locations, modernized controls and the full weight of the RE2 and RE4 Remake production quality applied to this story is genuinely exciting.',
         'Steve Burnside could be made into a character worth caring about from the start rather than just at the end. The Ashford twins could be genuinely terrifying. The Antarctic base could be something more than a momentum killer.',
         'This should have happened before RE3 Remake. The priority level on this file is critical and it has been critical for years.'
@@ -6353,12 +6360,18 @@
 
     if (num === '01') {
       var cvTextInner =
-        '<div class="cv001-title">Code Veronica Remake</div>' +
-        '<div class="cv001-subtitle">Investigator Report</div>' +
-        '<div class="cv001-body">' + reportHTML + '</div>' +
-        '<div class="cv001-evidence-safezone">' +
-          '<div class="cv001-evidence-head">Evidence Notes</div>' +
-          '<ul class="cv001-evidence-list">' + evidenceHTML + '</ul>' +
+        '<div class="cv001-title">Resident Evil Veronica</div>' +
+        '<div class="cv001-subtitle">Announced · Fall 2027</div>' +
+        '<div class="cv001-body cv001-preview">' +
+          '<p><a href="https://www.youtube.com/watch?v=uxUMXniTfjM">Reveal trailer</a></p>' +
+          '<p><a href="https://www.youtube.com/watch?v=6sOCTAhI3aM">Second trailer</a></p>' +
+          '<p>Actual review coming when the game drops and I’ve played it.</p>' +
+          '<details><summary>Original investigator report</summary>' + reportHTML +
+            '<div class="cv001-evidence-safezone">' +
+              '<div class="cv001-evidence-head">Evidence Notes</div>' +
+              '<ul class="cv001-evidence-list">' + evidenceHTML + '</ul>' +
+            '</div>' +
+          '</details>' +
         '</div>';
       document.getElementById('page-wanted').classList.remove('re5002-page', 'ob003-page', 're1004-page', 're0005-page', 're6006-page');
       document.getElementById('page-wanted').classList.add('cv001-page');
@@ -6787,6 +6800,9 @@
       document.getElementById('page-wanted').style.display = 'none';
       document.getElementById('page-hub').style.display    = '';
       document.documentElement.classList.remove('wanted-open');
+      if (window.location.hash === '#resident-evil-veronica') {
+        history.replaceState(null, '', '#wanted');
+      }
       document.body.style.overflow = '';
       if (window.innerWidth > 900) unlockScroll();
       window.scrollTo(0, 0);
@@ -6823,6 +6839,12 @@
       });
     }, 620);
   };
+
+  function openVeronicaFromHash() {
+    if (window.location.hash === '#resident-evil-veronica') window.openWantedFile('01');
+  }
+  window.addEventListener('hashchange', openVeronicaFromHash);
+  openVeronicaFromHash();
 
   // ── Fade-in when arriving at #wanted from external nav ────────────────────
   (function() {
