@@ -4989,7 +4989,7 @@
         </div>
         <div class="card-info">
           <div class="card-title">Resident Evil Veronica</div>
-          <div class="card-score veronica-status"><span aria-hidden="true">✅</span> Fall 2027</div>
+          <div class="card-score veronica-status">Fall 2027</div>
         </div>
       </a>
 
@@ -5126,7 +5126,7 @@
 
     <div class="wanted-card" onclick="openWantedFile('01')">
       <div class="wanted-card-header">
-        <span class="wanted-case-num">Case File #001</span>
+        <span class="wanted-case-num">Case File #001 <span role="img" aria-label="Completed">✅</span></span>
         <span class="wanted-priority critical">Priority: Critical</span>
       </div>
       <div class="wanted-stamp-zone">
@@ -6023,8 +6023,7 @@
   });
 
   // ── Enhancement 4: Scroll reveal ──────────────────────────────────────────
-  const revealCards = cards.filter(card => card.getAttribute('href') !== '#resident-evil-veronica');
-  revealCards.forEach(card => card.classList.add('scroll-hidden'));
+  cards.forEach(card => card.classList.add('scroll-hidden'));
 
   const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -6039,7 +6038,7 @@
     });
   }, { threshold: 0.08 });
 
-  revealCards.forEach(card => revealObserver.observe(card));
+  cards.forEach(card => revealObserver.observe(card));
 
   // ── RPD background music + global mute toggle ────────────────────────────
   window._musicMuted = false;
