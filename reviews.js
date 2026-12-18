@@ -10,6 +10,39 @@
 
 const REVIEWS = [
     {
+        "id": 1797541007000,
+        "slug": "breeder-review",
+        "seoTitle": "Breeder Review (2026) | WretVision",
+        "seoDescription": "Breeder (2026) review. A grotesque eugenics premise, 400 days in a metal box, and a cold-blooded twist ending that makes the whole thing worth a 7/10.",
+        "category": "movie",
+        "title": "Breeder",
+        "year": 2026,
+        "director": "Alex Goyette",
+        "runtime": "97 min",
+        "rating": "R",
+        "genres": [
+            "Horror",
+            "Thriller"
+        ],
+        "score": 7,
+        "featured": false,
+        "excerpt": "Breeder gets a little too gruesome in the middle, but its dark eugenics premise and genuinely twisted ending caught me off guard.",
+        "body": [
+            "In hindsight, I actually liked Breeder quite a bit. The setup is classic desperate-genius territory: Russell is an engaged dropout trying to scrape together funding for his research, and every institution shuts the door in his face because he does not have a bachelor's or a PhD to wave around. Then an anonymous invite lands in his lap. He shows up at this remote estate, and the woman running the place explains that she breeds puppies, except she is ready to move beyond dogs and start breeding humans.",
+            "On paper, her pitch is actually pretty interesting as a sci-fi horror hook. She wants to pair highly intelligent people together so the low-life crowd eventually dies out and only smart people are left to push technology forward. Obviously she is insane, and when Russell realizes what she is actually asking and cannot go through with it, the polite pitch drops fast. She knocks him out and locks him inside a cramped metal box for what has to be at least 300 to 400 days, forcing him to provide sperm so she can inseminate her six adopted daughters. Out in the backyard, there is literally a graveyard full of all the other men she trapped who tried to run and ended up dead.",
+            "Some of that middle stretch gets a bit too gruesome for its own good, and there are moments where the gross-out factor feels like it is trying too hard. What kept me invested was one of the daughters, Ainsley, who Russell actually connects with and ends up getting pregnant. I really liked her, which made it genuinely sad when she tries to escape with him, takes way too long to move, and gets caught by the mother. Locking her in the freezer until she dies is brutal. When Russell finally snaps and makes his break, fashioning a wooden spear, driving it straight through another daughter's neck, and grabbing the keys, you are completely on board for him to burn the whole place down.",
+            "The escape itself is pure chaos. The mother catches him on the way out, so Russell literally throws the baby toward her, uses the split second she tries to catch it to knock her down a shaft, and grabs the baby safely before heading down with her gun. Standing right over her with a loaded weapon, every horror movie instinct tells you he is about to pull the trigger and roll credits. He does not.",
+            "Instead, the movie hard-cuts to Russell on a massive stage delivering an Apple or Nvidia style keynote presentation, backed by a literal blank check because the old woman was selling those engineered kids on the black market for obscene money. And there she is, sitting right there in a wheelchair, alive and still bankrolling him. When he goes home to his fiancée, who we learned earlier could not have kids of their own, they are raising that same baby as their adopted child, and the little girl is already solving complex puzzles. The villain was sick in the head, and somehow she was right about the genetics.",
+            "The darkest part is what happens behind closed doors at home. Russell even names the kid after Ainsley, which is completely unhinged when you stop to think about it. Worse, they are sitting in relationship therapy while he keeps feeding his fiancée the lie that he cheated on her in Paris, all so he can protect his arrangement with the woman in the wheelchair and keep those blank checks coming. Part of me really wished he had just killed the old lady at the end and still found a way to cash the money without lying to his fiancée for the rest of his life. Even so, watching a guy go from victim to cold-blooded tech mogul living a total facade was a genuinely twisted surprise, and that unexpected ending easily earns Breeder a 7 out of 10."
+        ],
+        "images": [],
+        "verdict": "7/10: Unnecessarily gruesome in spots, but a sharp human-breeding premise and a cold-blooded twist ending make Breeder stick.",
+        "media": {
+            "poster": "https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg"
+        }
+    },
+    {
         "id": 1797026632511,
         "slug": "silent-hill-2-remake-review",
         "seoTitle": "Silent Hill 2 Remake Review (2024) | WretVision",
