@@ -242,7 +242,22 @@
     byId('review-verdict').textContent = review.verdict || review.excerpt || '';
     for (const paragraph of review.body || []) {
       const element = document.createElement('p');
-      element.textContent = paragraph;
+      const formatting = /\*\*\*([^*]+)\*\*\*|\*\*([^*]+)\*\*|\*([^*]+)\*/g;
+      let cursor = 0;
+      for (const match of paragraph.matchAll(formatting)) {
+        element.append(paragraph.slice(cursor, match.index));
+        const formatted = document.createElement(match[3] ? 'em' : 'strong');
+        if (match[1]) {
+          const italic = document.createElement('em');
+          italic.textContent = match[1];
+          formatted.append(italic);
+        } else {
+          formatted.textContent = match[2] || match[3];
+        }
+        element.append(formatted);
+        cursor = match.index + match[0].length;
+      }
+      element.append(paragraph.slice(cursor));
       byId('review-body').append(element);
     }
     if (review.steamReviewUrl) {
