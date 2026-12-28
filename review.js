@@ -143,8 +143,8 @@
       matchSeries: 'harry potter',
       season: 1,
       episodes: [
-        { ep: 1, title: 'Premiere · Part 1', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' },
-        { ep: 2, title: 'Premiere · Part 2', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' }
+        { ep: 1, title: 'Episode 1', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' },
+        { ep: 2, title: 'Episode 2', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' }
       ]
     },
     {
@@ -209,6 +209,12 @@
         return r.episode === item.ep || (r.title && r.title.toLowerCase().includes('episode ' + item.ep));
       });
 
+      if (epReview?.episodeEnd) {
+        const selected = Number(new URLSearchParams(location.search).get('episode'));
+        const active = selected >= epReview.episode && selected <= epReview.episodeEnd ? selected : epReview.episode;
+        const current = review.id === epReview.id && active === item.ep;
+        return `<a href="${reviewUrl(epReview)}&episode=${item.ep}#review-title" class="series-nav-item${current ? ' current' : ''}"${current ? ' aria-current="page"' : ''}>Episode ${item.ep}</a>`;
+      }
       const isCurrent = (epReview && (epReview.id === review.id || epReview.slug === review.slug)) ||
                         (review.episode === item.ep);
       if (isCurrent) {

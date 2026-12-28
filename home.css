@@ -1061,3 +1061,5 @@ body {
   color: var(--muted);
   font-weight: 400;
 }
+
+.series-rail:has(> :nth-child(2):last-child) .series-card { flex-basis: min(210px, calc(50% - 0.425rem)); min-width: 0; }

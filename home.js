@@ -78,7 +78,7 @@
       const now = new Date();
       const isPinned = (featured.pinnedUntil && new Date(featured.pinnedUntil) >= now) || (featured.featured && !featured.pinnedUntil);
       const kickerText = isPinned ? 'Featured Series' : 'Latest Review';
-      const parts = [kickerText, featured.year, featured.category?.toUpperCase()];
+      const parts = [kickerText, featured.episodeEnd && `Season ${featured.season} · Episodes ${featured.episode}–${featured.episodeEnd}`, featured.year, featured.category?.toUpperCase()];
       if (isHorror(featured)) parts.push('HORROR');
       kickerEl.textContent = parts.filter(Boolean).join(' · ');
     }
@@ -86,7 +86,7 @@
     const titleEl = document.getElementById('hero-title');
     if (titleEl) {
       const hasSeason = /season\s+\d+/i.test(featured.title);
-      titleEl.textContent = featured.title + (!hasSeason && featured.season ? ` Season ${featured.season}` : '');
+      titleEl.textContent = featured.title + (!featured.episodeEnd && !hasSeason && featured.season ? ` Season ${featured.season}` : '');
     }
 
     const metaEl = document.getElementById('hero-meta');
@@ -130,12 +130,12 @@
       tabLabel: 'Harry Potter · S1',
       tag: '🔥 AIRING NOW',
       title: 'Harry Potter — Season 1 Tracker',
-      sub: 'Episodes 1 and 2 share one premiere review',
+      sub: 'One review covers both episodes',
       matchSeries: 'harry potter',
       season: 1,
       episodes: [
-        { ep: 1, title: 'Premiere · Part 1', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' },
-        { ep: 2, title: 'Premiere · Part 2', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' }
+        { ep: 1, title: 'Episode 1', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' },
+        { ep: 2, title: 'Episode 2', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' }
       ]
     },
     {
@@ -253,9 +253,9 @@
 
       if (epReview) {
         return `
-          <a href="${reviewUrl(epReview)}" class="series-card is-active">
+          <a href="${reviewUrl(epReview)}${epReview.episodeEnd ? `&episode=${item.ep}` : ''}" class="series-card is-active">
             <div class="series-card-top">
-              <span class="series-card-num">EPISODE ${item.ep}</span>
+              <span class="series-card-num">${epReview.episodeEnd ? `SEASON ${hub.season}` : `EPISODE ${item.ep}`}</span>
               <span class="series-card-score">${epReview.score == null ? '' : epReview.score + ' / 10'}</span>
             </div>
             <div class="series-card-name">${item.title}</div>

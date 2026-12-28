@@ -26,7 +26,7 @@ const REVIEWS = [
             "Adventure"
         ],
         "score": null,
-        "featured": false,
+        "featured": true,
         "excerpt": "Dominic McLaughlin makes a fantastic Harry Potter. So why does Hogwarts remind me of Shutter Island?",
         "body": [
             "I know a lot of people are hating on HBO’s Harry Potter, and if I’m being completely honest, Harry Potter didn’t need a reboot. I think we can all agree on that. But it’s here, and having seen the first two episodes, I don’t think it’s nearly as bad as some people are making it out to be. There’s just something about the entire thing that feels off to me.",
