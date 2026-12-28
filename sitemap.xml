@@ -56,7 +56,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wretvision.com/review.html?slug=harry-potter-season-1-episodes-1-2-review</loc>
+    <loc>https://wretvision.com/review.html?slug=harry-potter-season-1-episode-2-review</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wretvision.com/review.html?slug=harry-potter-season-1-episode-1-review</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
