@@ -143,8 +143,8 @@
       matchSeries: 'harry potter',
       season: 1,
       episodes: [
-        { ep: 1, title: 'Episode 1', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' },
-        { ep: 2, title: 'Episode 2', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' }
+        { ep: 1, title: 'Episode 1', date: 'Dec 25', slug: 'harry-potter-season-1-episode-1-review' },
+        { ep: 2, title: 'Episode 2', date: 'Dec 25', slug: 'harry-potter-season-1-episode-2-review' }
       ]
     },
     {
@@ -209,11 +209,9 @@
         return r.episode === item.ep || (r.title && r.title.toLowerCase().includes('episode ' + item.ep));
       });
 
-      if (epReview?.episodeEnd) {
-        const selected = Number(new URLSearchParams(location.search).get('episode'));
-        const active = selected >= epReview.episode && selected <= epReview.episodeEnd ? selected : epReview.episode;
-        const current = review.id === epReview.id && active === item.ep;
-        return `<a href="${reviewUrl(epReview)}&episode=${item.ep}#review-title" class="series-nav-item${current ? ' current' : ''}"${current ? ' aria-current="page"' : ''}>Episode ${item.ep}</a>`;
+      if (epReview && tracker.matchSeries === 'harry potter') {
+        const current = review.id === epReview.id;
+        return `<a href="${reviewUrl(epReview)}" class="series-nav-item${current ? ' current' : ''}"${current ? ' aria-current="page"' : ''}>Episode ${item.ep}</a>`;
       }
       const isCurrent = (epReview && (epReview.id === review.id || epReview.slug === review.slug)) ||
                         (review.episode === item.ep);
@@ -243,9 +241,9 @@
       ...(review.genres || []).slice(0, 2),
     ].join(' · ');
     const hasSeason = /season\s+\d+/i.test(review.title);
-    byId('review-title').textContent = review.title + (!review.episodeEnd && !hasSeason && review.season ? ' Season ' + review.season : '');
+    byId('review-title').textContent = review.title + (!review.episode && !hasSeason && review.season ? ' Season ' + review.season : '');
     byId('review-meta').textContent = [
-      review.episodeEnd && `Season ${review.season} · Episodes ${review.episode}–${review.episodeEnd}`,
+      !hasSeason && review.episode && `Season ${review.season} · Episode ${review.episode}`,
       review.year,
       review.director && (review.category === 'game' ? 'Developed by ' : 'Directed by ') + review.director,
       review.runtime,
@@ -298,7 +296,8 @@
   }
 
   const params = new URLSearchParams(window.location.search);
-  const slug = params.get('slug');
+  const legacy = params.get('slug') === 'harry-potter-season-1-episodes-1-2-review';
+  const slug = legacy ? `harry-potter-season-1-episode-${params.get('episode') === '2' ? 2 : 1}-review` : params.get('slug');
   const id = parseInt(params.get('id'), 10);
   const allReviews = typeof REVIEWS === 'undefined' ? [] : REVIEWS;
   const review = slug ? allReviews.find((item) => item.slug === slug) : allReviews.find((item) => item.id === id);
@@ -316,6 +315,6 @@
     window.location.replace(review.externalUrl);
     return;
   }
-  if (!slug && review.slug) window.history.replaceState({}, '', reviewUrl(review));
+  if ((!slug || legacy) && review.slug) window.history.replaceState({}, '', reviewUrl(review));
   renderReview(review, allReviews);
 }());
