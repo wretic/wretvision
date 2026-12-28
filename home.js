@@ -126,6 +126,19 @@
 
   const SERIES_HUBS = [
     {
+      id: 'harry-potter',
+      tabLabel: 'Harry Potter · S1',
+      tag: '🔥 AIRING NOW',
+      title: 'Harry Potter — Season 1 Tracker',
+      sub: 'Episodes 1 and 2 share one premiere review',
+      matchSeries: 'harry potter',
+      season: 1,
+      episodes: [
+        { ep: 1, title: 'Premiere · Part 1', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' },
+        { ep: 2, title: 'Premiere · Part 2', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' }
+      ]
+    },
+    {
       id: 'blade-runner-2099',
       tabLabel: 'Blade Runner 2099 · S1',
       tag: '🔥 AIRING NOW',
@@ -243,7 +256,7 @@
           <a href="${reviewUrl(epReview)}" class="series-card is-active">
             <div class="series-card-top">
               <span class="series-card-num">EPISODE ${item.ep}</span>
-              <span class="series-card-score">${epReview.score ?? '—'} / 10</span>
+              <span class="series-card-score">${epReview.score == null ? '' : epReview.score + ' / 10'}</span>
             </div>
             <div class="series-card-name">${item.title}</div>
             <div class="series-card-meta">Read Review →</div>
@@ -349,7 +362,7 @@
 
       return {
         ...ep1,
-        _bundleCount: eps.length,
+        _bundleCount: eps.reduce((n, e) => n + (e.episodeEnd ?? e.episode) - e.episode + 1, 0),
         _bundleAvgScore: avgScore
       };
     });
@@ -375,7 +388,7 @@
         <div class="card-art">
           <img src="${imgUrl}" alt="${displayTitle}" loading="lazy" onerror="this.style.display='none'">
           <span class="card-cat-tag">${categoryLabels[r.category] || 'Media'}</span>
-          <div class="card-score ${horror ? 'horror' : ''}">${displayScore}</div>
+          <div class="card-score ${horror ? 'horror' : ''}">${displayScore ?? ''}</div>
           <button class="card-save ${saved ? 'saved' : ''}" data-id="${r.id}" title="Save to Watchlist">${saved ? '★' : '☆'}</button>
         </div>
         <div class="card-body">
@@ -596,7 +609,7 @@
             <div style="font-weight: 600; color: var(--text);">${r.title} (${r.year || ''})</div>
             <div style="font-size: .82rem; color: var(--muted);">${r.category.toUpperCase()} · ${(r.genres || []).slice(0, 2).join(', ')}</div>
           </div>
-          <div style="font-weight: 700; color: var(--accent);">${r.score ?? ''} / 10</div>
+          <div style="font-weight: 700; color: var(--accent);">${r.score == null ? '' : r.score + ' / 10'}</div>
         </a>
       `).join('');
     }

@@ -12,6 +12,7 @@ let activeCategory  = 'all'; // set by each page on load
 
 // ── HELPERS ──────────────────────────────────────────────────
 function buildRatingBlocks(score) {
+  if (score == null) return '';
   let html = '';
   for (let i = 1; i <= 10; i++) {
     html += `<span class="rating-block${i > score ? ' empty' : ''}"></span>`;
@@ -363,7 +364,7 @@ function renderRelatedReviews(review) {
         ${related.map(r => `
           <a href="${reviewUrl(r)}" class="related-link review-card-category-${r.category}" data-id="${r.id}">
             <span class="related-name">${r.title} (${r.year})</span>
-            <span class="related-score">${r.score}/10</span>
+            <span class="related-score">${r.score == null ? '' : r.score + '/10'}</span>
           </a>
         `).join('')}
       </div>
@@ -477,7 +478,7 @@ function buildTopRated() {
     a.dataset.id = r.id;
     a.innerHTML = `
       <span class="sidebar-movie-title">${r.title} (${r.year})</span>
-      <span class="sidebar-score">${r.score}/10</span>
+      <span class="sidebar-score">${r.score == null ? '' : r.score + '/10'}</span>
     `;
     a.addEventListener('click', e => {
       if (activeCategory !== 'all') {
@@ -497,8 +498,9 @@ function updateStats(filtered) {
   const allG   = new Set();
   filtered.forEach(r => r.genres.forEach(g => allG.add(g)));
   const earliest = filtered.length > 0 ? Math.min(...filtered.map(r => r.year)) : '—';
-  const avg      = total > 0
-    ? (filtered.reduce((s, r) => s + r.score, 0) / total).toFixed(1)
+  const rated = filtered.filter(r => r.score != null);
+  const avg = rated.length > 0
+    ? (rated.reduce((s, r) => s + r.score, 0) / rated.length).toFixed(1)
     : '—';
 
   const el = (id) => document.getElementById(id);
@@ -829,7 +831,7 @@ function renderTopRated() {
       <li>
         <a href="${reviewUrl(r)}" class="top-rated-link" data-id="${r.id}">
           <span class="sidebar-movie-title">${r.title}</span>
-          <span class="sidebar-score">${r.score}/10</span>
+          <span class="sidebar-score">${r.score == null ? '' : r.score + '/10'}</span>
         </a>
       </li>
     `).join('')

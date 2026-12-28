@@ -138,6 +138,16 @@
 
   const SERIES_TRACKERS = [
     {
+      badge: '🔥 AIRING NOW',
+      guideTitle: 'Harry Potter — Season 1 Episode Guide',
+      matchSeries: 'harry potter',
+      season: 1,
+      episodes: [
+        { ep: 1, title: 'Premiere · Part 1', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' },
+        { ep: 2, title: 'Premiere · Part 2', date: 'Dec 25', slug: 'harry-potter-season-1-episodes-1-2-review' }
+      ]
+    },
+    {
       matchSeries: 'blade runner 2099',
       season: 1,
       badge: '🔥 AIRING NOW',
@@ -202,7 +212,7 @@
       const isCurrent = (epReview && (epReview.id === review.id || epReview.slug === review.slug)) ||
                         (review.episode === item.ep);
       if (isCurrent) {
-        return `<span class="series-nav-item current">Ep ${item.ep}: ${item.title} (${review.score ?? '—'}/10)</span>`;
+        return `<span class="series-nav-item current">Ep ${item.ep}: ${item.title} ${review.score == null ? '' : '(' + review.score + '/10)'}</span>`;
       }
       if (epReview) {
         return `<a href="${reviewUrl(epReview)}" class="series-nav-item">Ep ${item.ep}: ${item.title} (${epReview.score ?? '—'}/10)</a>`;
@@ -227,8 +237,9 @@
       ...(review.genres || []).slice(0, 2),
     ].join(' · ');
     const hasSeason = /season\s+\d+/i.test(review.title);
-    byId('review-title').textContent = review.title + (!hasSeason && review.season ? ' Season ' + review.season : '');
+    byId('review-title').textContent = review.title + (!review.episodeEnd && !hasSeason && review.season ? ' Season ' + review.season : '');
     byId('review-meta').textContent = [
+      review.episodeEnd && `Season ${review.season} · Episodes ${review.episode}–${review.episodeEnd}`,
       review.year,
       review.director && (review.category === 'game' ? 'Developed by ' : 'Directed by ') + review.director,
       review.runtime,
